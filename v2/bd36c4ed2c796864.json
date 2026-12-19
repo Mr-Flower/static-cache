@@ -1,0 +1,222 @@
+{
+ "sitetag": "itpornit",
+ "base": "https://www.itpornit.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/itpornit.com?size=120",
+ "newUrl": "https://www.itpornit.com/latest-updates/[{page}/]",
+ "mvUrl": "https://www.itpornit.com/most-popular/[{page}/]",
+ "hotUrl": "https://www.itpornit.com/top-rated/[{page}/]",
+ "searchUrl": "https://www.itpornit.com/search/{q}/?mode=async&function=get_block&block_id=list_videos_videos_list_search_result&q={q}&from_videos={page}",
+ "searchReplacer": "-",
+ "listDiv": "div.item",
+ "excludeSelector": "span.line-private",
+ "linkSelector": "a[href*=/videos/]",
+ "titleSelector": "strong.title",
+ "imgSelector": "img.thumb",
+ "imgAttr": "data-original",
+ "durationSelector": "div.duration",
+ "previewAttr": "data-preview",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [
+   "video(?:_alt)?_url\\d*\\s*:\\s*'([^']+)'",
+   "(https?://[^\"'\\s]*/get_file/[^\"'\\s]*\\.mp4/?[^\"'\\s]*)"
+  ],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "Amatoriali",
+   "url": "https://www.itpornit.com/categories/amatoriali/[{page}/]"
+  },
+  {
+   "label": "Anale",
+   "url": "https://www.itpornit.com/categories/anale/[{page}/]"
+  },
+  {
+   "label": "Asiatiche",
+   "url": "https://www.itpornit.com/categories/asiatiche/[{page}/]"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://www.itpornit.com/categories/bdsm/[{page}/]"
+  },
+  {
+   "label": "Bionde",
+   "url": "https://www.itpornit.com/categories/bionde/[{page}/]"
+  },
+  {
+   "label": "Bukkake",
+   "url": "https://www.itpornit.com/categories/bukkake/[{page}/]"
+  },
+  {
+   "label": "Car Sex Italiani",
+   "url": "https://www.itpornit.com/categories/car-sex-italiani/[{page}/]"
+  },
+  {
+   "label": "Casting",
+   "url": "https://www.itpornit.com/categories/casting/[{page}/]"
+  },
+  {
+   "label": "Cazzi Grossi",
+   "url": "https://www.itpornit.com/categories/cazzi-grossi/[{page}/]"
+  },
+  {
+   "label": "Celebrità",
+   "url": "https://www.itpornit.com/categories/celebrita/[{page}/]"
+  },
+  {
+   "label": "Ciccione",
+   "url": "https://www.itpornit.com/categories/ciccione/[{page}/]"
+  },
+  {
+   "label": "Cuckold",
+   "url": "https://www.itpornit.com/categories/cuckold/[{page}/]"
+  },
+  {
+   "label": "Dialoghi Italiani",
+   "url": "https://www.itpornit.com/categories/dialoghi-italiani/[{page}/]"
+  },
+  {
+   "label": "Dildo",
+   "url": "https://www.itpornit.com/categories/dildo/[{page}/]"
+  },
+  {
+   "label": "Doppie Penetrazioni",
+   "url": "https://www.itpornit.com/categories/doppie-penetrazioni/[{page}/]"
+  },
+  {
+   "label": "Esibizionismo",
+   "url": "https://www.itpornit.com/categories/esibizionismo/[{page}/]"
+  },
+  {
+   "label": "Fetish",
+   "url": "https://www.itpornit.com/categories/fetish/[{page}/]"
+  },
+  {
+   "label": "Fiche Pelose",
+   "url": "https://www.itpornit.com/categories/fiche-pelose/[{page}/]"
+  },
+  {
+   "label": "Film Porno Italiani",
+   "url": "https://www.itpornit.com/categories/film-porno-italiani/[{page}/]"
+  },
+  {
+   "label": "Fisting",
+   "url": "https://www.itpornit.com/categories/fisting/[{page}/]"
+  },
+  {
+   "label": "Gay",
+   "url": "https://www.itpornit.com/categories/gay/[{page}/]"
+  },
+  {
+   "label": "Interraziali",
+   "url": "https://www.itpornit.com/categories/interraziali/[{page}/]"
+  },
+  {
+   "label": "Italiane Social",
+   "url": "https://www.itpornit.com/categories/italiane-social/[{page}/]"
+  },
+  {
+   "label": "Latine",
+   "url": "https://www.itpornit.com/categories/latine/[{page}/]"
+  },
+  {
+   "label": "Lesbiche",
+   "url": "https://www.itpornit.com/categories/lesbiche/[{page}/]"
+  },
+  {
+   "label": "Lingerie",
+   "url": "https://www.itpornit.com/categories/lingerie/[{page}/]"
+  },
+  {
+   "label": "Masturbazione",
+   "url": "https://www.itpornit.com/categories/masturbazione/[{page}/]"
+  },
+  {
+   "label": "Masturbazione maschile",
+   "url": "https://www.itpornit.com/categories/masturbazione-maschile/[{page}/]"
+  },
+  {
+   "label": "Mature",
+   "url": "https://www.itpornit.com/categories/mature/[{page}/]"
+  },
+  {
+   "label": "MILF",
+   "url": "https://www.itpornit.com/categories/milf/[{page}/]"
+  },
+  {
+   "label": "Morettine",
+   "url": "https://www.itpornit.com/categories/morettine/[{page}/]"
+  },
+  {
+   "label": "Nere",
+   "url": "https://www.itpornit.com/categories/nere/[{page}/]"
+  },
+  {
+   "label": "Orge e Gang Bang",
+   "url": "https://www.itpornit.com/categories/orge-e-gang-bang/[{page}/]"
+  },
+  {
+   "label": "Pompini",
+   "url": "https://www.itpornit.com/categories/pompini/[{page}/]"
+  },
+  {
+   "label": "Porno Italiani Pov",
+   "url": "https://www.itpornit.com/categories/porno-italiani-pov/[{page}/]"
+  },
+  {
+   "label": "Pornostar",
+   "url": "https://www.itpornit.com/categories/pornostar/[{page}/]"
+  },
+  {
+   "label": "Rosse",
+   "url": "https://www.itpornit.com/categories/rosse/[{page}/]"
+  },
+  {
+   "label": "Sborrate",
+   "url": "https://www.itpornit.com/categories/sborrate/[{page}/]"
+  },
+  {
+   "label": "Sesso in Pubblico",
+   "url": "https://www.itpornit.com/categories/sesso-in-pubblico/[{page}/]"
+  },
+  {
+   "label": "Squirting",
+   "url": "https://www.itpornit.com/categories/squirting/[{page}/]"
+  },
+  {
+   "label": "Tatuate",
+   "url": "https://www.itpornit.com/categories/tatuate/[{page}/]"
+  },
+  {
+   "label": "Teen",
+   "url": "https://www.itpornit.com/categories/teen/[{page}/]"
+  },
+  {
+   "label": "Tettone",
+   "url": "https://www.itpornit.com/categories/tettone/[{page}/]"
+  },
+  {
+   "label": "TRANS",
+   "url": "https://www.itpornit.com/categories/trans/[{page}/]"
+  },
+  {
+   "label": "Travestiti",
+   "url": "https://www.itpornit.com/categories/travestiti/[{page}/]"
+  },
+  {
+   "label": "Vintage",
+   "url": "https://www.itpornit.com/categories/vintage/[{page}/]"
+  },
+  {
+   "label": "Webcam",
+   "url": "https://www.itpornit.com/categories/webcam/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-"
+}

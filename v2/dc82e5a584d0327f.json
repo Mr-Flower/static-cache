@@ -1,0 +1,26 @@
+{
+ "sitetag": "youramateurporn",
+ "base": "https://www.youramateurporn.com/",
+ "logo": "https://favicon.yandex.net/favicon/v2/youramateurporn.com?size=120",
+ "newUrl": "https://www.youramateurporn.com/most-recent/page{page}.html",
+ "mvUrl": "https://www.youramateurporn.com/most-viewed/page{page}.html",
+ "hotUrl": "https://www.youramateurporn.com/top-rated/page{page}.html",
+ "searchUrl": "https://www.youramateurporn.com/search/{q}/page{page}.html",
+ "searchReplacer": "-",
+ "listDiv": "div.item-col.-video:not(.nav-drop-inner-col div)",
+ "linkSelector": "a[href*=/video/]",
+ "titleSelector": "span.item-name",
+ "imgSelector": "img",
+ "imgAttr": "data-src",
+ "durationSelector": "span.item-time",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "source[src*=.mp4]",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {}
+}

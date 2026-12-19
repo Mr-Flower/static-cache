@@ -1,0 +1,141 @@
+{
+ "sitetag": "ruleporn",
+ "base": "https://ruleporn.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/ruleporn.com?size=120",
+ "newUrl": "https://ruleporn.com/latest-updates/[{page}/]",
+ "mvUrl": "https://ruleporn.com/most-popular/[{page}/]",
+ "hotUrl": "https://ruleporn.com/top-rated/[{page}/]",
+ "searchUrl": "https://ruleporn.com/search/{q}/?from_videos={page}",
+ "searchReplacer": "-",
+ "listDiv": "div.item",
+ "linkSelector": "a[href*=/video/]",
+ "titleSelector": "strong.title",
+ "imgSelector": "img.thumb",
+ "imgAttr": "src",
+ "durationSelector": "div.duration",
+ "previewAttr": "data-preview",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [
+   "video(?:_alt)?_url\\d*\\s*:\\s*'([^']+)'",
+   "(https?://[^\"'\\s]*/get_file/[^\"'\\s]*\\.mp4/?[^\"'\\s]*)"
+  ],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "Amateur",
+   "url": "https://ruleporn.com/categories/amateur/[{page}/]"
+  },
+  {
+   "label": "Anal",
+   "url": "https://ruleporn.com/categories/anal/[{page}/]"
+  },
+  {
+   "label": "Asian",
+   "url": "https://ruleporn.com/categories/asian/[{page}/]"
+  },
+  {
+   "label": "Big Ass",
+   "url": "https://ruleporn.com/tags/big-ass/[{page}/]"
+  },
+  {
+   "label": "Big Cock",
+   "url": "https://ruleporn.com/tags/big-cock/[{page}/]"
+  },
+  {
+   "label": "Blonde",
+   "url": "https://ruleporn.com/categories/blonde/[{page}/]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://ruleporn.com/categories/blowjob/[{page}/]"
+  },
+  {
+   "label": "Brunette",
+   "url": "https://ruleporn.com/categories/brunette/[{page}/]"
+  },
+  {
+   "label": "Couple",
+   "url": "https://ruleporn.com/categories/couple/[{page}/]"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://ruleporn.com/categories/creampie/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://ruleporn.com/categories/cumshot/[{page}/]"
+  },
+  {
+   "label": "Facial",
+   "url": "https://ruleporn.com/categories/facial/[{page}/]"
+  },
+  {
+   "label": "Girlfriend",
+   "url": "https://ruleporn.com/tags/girlfriend/[{page}/]"
+  },
+  {
+   "label": "HandJob",
+   "url": "https://ruleporn.com/categories/handjob/[{page}/]"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://ruleporn.com/categories/hardcore/[{page}/]"
+  },
+  {
+   "label": "Homemade",
+   "url": "https://ruleporn.com/tags/homemade/[{page}/]"
+  },
+  {
+   "label": "Interracial",
+   "url": "https://ruleporn.com/categories/interracial/[{page}/]"
+  },
+  {
+   "label": "Lesbian",
+   "url": "https://ruleporn.com/categories/lesbian/[{page}/]"
+  },
+  {
+   "label": "Masturbation",
+   "url": "https://ruleporn.com/tags/masturbation/[{page}/]"
+  },
+  {
+   "label": "Mature",
+   "url": "https://ruleporn.com/categories/mature/[{page}/]"
+  },
+  {
+   "label": "MILF",
+   "url": "https://ruleporn.com/categories/milf/[{page}/]"
+  },
+  {
+   "label": "POV",
+   "url": "https://ruleporn.com/categories/pov/[{page}/]"
+  },
+  {
+   "label": "Public",
+   "url": "https://ruleporn.com/categories/public/[{page}/]"
+  },
+  {
+   "label": "Solo",
+   "url": "https://ruleporn.com/categories/solo/[{page}/]"
+  },
+  {
+   "label": "Teen",
+   "url": "https://ruleporn.com/categories/teen/[{page}/]"
+  },
+  {
+   "label": "Webcam",
+   "url": "https://ruleporn.com/categories/webcam/[{page}/]"
+  },
+  {
+   "label": "Wife",
+   "url": "https://ruleporn.com/categories/wife/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-"
+}

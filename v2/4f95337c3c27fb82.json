@@ -1,0 +1,190 @@
+{
+ "sitetag": "anysex",
+ "base": "https://anysex.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/anysex.com?size=120",
+ "newUrl": "https://anysex.com/videos/new/[{page}/]",
+ "mvUrl": "https://anysex.com/videos/most-viewed/[{page}/]",
+ "hotUrl": "https://anysex.com/videos/top-rated/[{page}/]",
+ "searchUrl": "https://anysex.com/search/?q={q}&from_videos={page}",
+ "searchReplacer": "-",
+ "listDiv": "div.item[data-video-id]",
+ "linkSelector": "a.popfire",
+ "titleSelector": "strong.title",
+ "imgSelector": "img",
+ "imgAttr": "src",
+ "durationSelector": "div.duration",
+ "previewAttr": "data-preview",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "Amateur",
+   "url": "https://anysex.com/videos/categories/amateur/[{page}/]"
+  },
+  {
+   "label": "Anal",
+   "url": "https://anysex.com/videos/categories/anal/[{page}/]"
+  },
+  {
+   "label": "Arab",
+   "url": "https://anysex.com/videos/categories/arab/[{page}/]"
+  },
+  {
+   "label": "Asian",
+   "url": "https://anysex.com/videos/categories/asian/[{page}/]"
+  },
+  {
+   "label": "BBW",
+   "url": "https://anysex.com/videos/categories/bbw/[{page}/]"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://anysex.com/videos/categories/bdsm/[{page}/]"
+  },
+  {
+   "label": "Big Dick",
+   "url": "https://anysex.com/videos/categories/big-dick/[{page}/]"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://anysex.com/videos/categories/big-tits/[{page}/]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://anysex.com/videos/categories/blowjob/[{page}/]"
+  },
+  {
+   "label": "Brazilian",
+   "url": "https://anysex.com/videos/categories/brazilian/[{page}/]"
+  },
+  {
+   "label": "British",
+   "url": "https://anysex.com/videos/categories/british/[{page}/]"
+  },
+  {
+   "label": "College",
+   "url": "https://anysex.com/videos/categories/college/[{page}/]"
+  },
+  {
+   "label": "Compilation",
+   "url": "https://anysex.com/videos/categories/compilation/[{page}/]"
+  },
+  {
+   "label": "Cuckold",
+   "url": "https://anysex.com/videos/categories/cuckold/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://anysex.com/videos/categories/cumshot/[{page}/]"
+  },
+  {
+   "label": "Double Penetration",
+   "url": "https://anysex.com/videos/categories/dp/[{page}/]"
+  },
+  {
+   "label": "Ebony",
+   "url": "https://anysex.com/videos/categories/ebony/[{page}/]"
+  },
+  {
+   "label": "Fisting",
+   "url": "https://anysex.com/videos/categories/fisting/[{page}/]"
+  },
+  {
+   "label": "French",
+   "url": "https://anysex.com/videos/categories/french/[{page}/]"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://anysex.com/videos/categories/gangbang/[{page}/]"
+  },
+  {
+   "label": "German",
+   "url": "https://anysex.com/videos/categories/german/[{page}/]"
+  },
+  {
+   "label": "Hairy",
+   "url": "https://anysex.com/videos/categories/hairy/[{page}/]"
+  },
+  {
+   "label": "Handjob",
+   "url": "https://anysex.com/videos/categories/handjob/[{page}/]"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://anysex.com/videos/categories/hardcore/[{page}/]"
+  },
+  {
+   "label": "Homemade",
+   "url": "https://anysex.com/videos/categories/homemade/[{page}/]"
+  },
+  {
+   "label": "Indian",
+   "url": "https://anysex.com/videos/categories/indian/[{page}/]"
+  },
+  {
+   "label": "Interracial",
+   "url": "https://anysex.com/videos/categories/interracial/[{page}/]"
+  },
+  {
+   "label": "Italian",
+   "url": "https://anysex.com/videos/categories/italian/[{page}/]"
+  },
+  {
+   "label": "Japanese",
+   "url": "https://anysex.com/videos/categories/japanese/[{page}/]"
+  },
+  {
+   "label": "Latina",
+   "url": "https://anysex.com/videos/categories/latina/[{page}/]"
+  },
+  {
+   "label": "Lesbian",
+   "url": "https://anysex.com/videos/categories/lesbian/[{page}/]"
+  },
+  {
+   "label": "Lingerie",
+   "url": "https://anysex.com/videos/categories/lingerie/[{page}/]"
+  },
+  {
+   "label": "Massage",
+   "url": "https://anysex.com/videos/categories/massage/[{page}/]"
+  },
+  {
+   "label": "Masturbation",
+   "url": "https://anysex.com/videos/categories/masturbation/[{page}/]"
+  },
+  {
+   "label": "Mature",
+   "url": "https://anysex.com/videos/categories/mature/[{page}/]"
+  },
+  {
+   "label": "MILF",
+   "url": "https://anysex.com/videos/categories/milf/[{page}/]"
+  },
+  {
+   "label": "Orgy",
+   "url": "https://anysex.com/videos/categories/orgy/[{page}/]"
+  },
+  {
+   "label": "Outdoor",
+   "url": "https://anysex.com/videos/categories/outdoor/[{page}/]"
+  },
+  {
+   "label": "Party",
+   "url": "https://anysex.com/videos/categories/party/[{page}/]"
+  },
+  {
+   "label": "POV",
+   "url": "https://anysex.com/videos/categories/pov/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-"
+}

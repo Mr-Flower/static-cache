@@ -1,0 +1,190 @@
+{
+ "sitetag": "mylust",
+ "base": "https://mylust.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/mylust.com?size=120",
+ "newUrl": "https://mylust.com/latest-updates/[{page}/]",
+ "mvUrl": "https://mylust.com/most-popular/[{page}/]",
+ "hotUrl": "https://mylust.com/top-rated/[{page}/]",
+ "searchUrl": "https://mylust.com/search/?q={q}&from_videos={page}",
+ "searchReplacer": "-",
+ "listDiv": "div.item[data-video-id]",
+ "linkSelector": "a.popfire",
+ "titleSelector": "strong.title",
+ "imgSelector": "img",
+ "imgAttr": "src",
+ "durationSelector": "div.duration",
+ "previewAttr": "data-preview",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "Anal",
+   "url": "https://mylust.com/categories/anal/[{page}/]"
+  },
+  {
+   "label": "Arab",
+   "url": "https://mylust.com/categories/arab/[{page}/]"
+  },
+  {
+   "label": "Asian",
+   "url": "https://mylust.com/categories/asian/[{page}/]"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://mylust.com/categories/bdsm/[{page}/]"
+  },
+  {
+   "label": "Big Ass",
+   "url": "https://mylust.com/categories/big-ass/[{page}/]"
+  },
+  {
+   "label": "Big Cock",
+   "url": "https://mylust.com/categories/big-cock/[{page}/]"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://mylust.com/categories/big-tits/[{page}/]"
+  },
+  {
+   "label": "Brazilian",
+   "url": "https://mylust.com/categories/brazilian/[{page}/]"
+  },
+  {
+   "label": "British",
+   "url": "https://mylust.com/categories/british/[{page}/]"
+  },
+  {
+   "label": "Bukkake",
+   "url": "https://mylust.com/categories/bukkake/[{page}/]"
+  },
+  {
+   "label": "Casting",
+   "url": "https://mylust.com/categories/casting/[{page}/]"
+  },
+  {
+   "label": "Compilation",
+   "url": "https://mylust.com/categories/compilation/[{page}/]"
+  },
+  {
+   "label": "Couple",
+   "url": "https://mylust.com/categories/couple/[{page}/]"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://mylust.com/categories/creampie/[{page}/]"
+  },
+  {
+   "label": "Cuckold",
+   "url": "https://mylust.com/categories/cuckold/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://mylust.com/categories/cumshot/[{page}/]"
+  },
+  {
+   "label": "Czech",
+   "url": "https://mylust.com/categories/czech/[{page}/]"
+  },
+  {
+   "label": "Deepthroat",
+   "url": "https://mylust.com/categories/deepthroat/[{page}/]"
+  },
+  {
+   "label": "Facial",
+   "url": "https://mylust.com/categories/facial/[{page}/]"
+  },
+  {
+   "label": "Feet",
+   "url": "https://mylust.com/categories/feet/[{page}/]"
+  },
+  {
+   "label": "Fetish",
+   "url": "https://mylust.com/categories/fetish/[{page}/]"
+  },
+  {
+   "label": "Fisting",
+   "url": "https://mylust.com/categories/fisting/[{page}/]"
+  },
+  {
+   "label": "French",
+   "url": "https://mylust.com/categories/french/[{page}/]"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://mylust.com/categories/gangbang/[{page}/]"
+  },
+  {
+   "label": "German",
+   "url": "https://mylust.com/categories/german/[{page}/]"
+  },
+  {
+   "label": "Hairy",
+   "url": "https://mylust.com/categories/hairy/[{page}/]"
+  },
+  {
+   "label": "Handjob",
+   "url": "https://mylust.com/categories/handjob/[{page}/]"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://mylust.com/categories/hardcore/[{page}/]"
+  },
+  {
+   "label": "Indian",
+   "url": "https://mylust.com/categories/indian/[{page}/]"
+  },
+  {
+   "label": "Interracial",
+   "url": "https://mylust.com/categories/interracial/[{page}/]"
+  },
+  {
+   "label": "Italian",
+   "url": "https://mylust.com/categories/italian/[{page}/]"
+  },
+  {
+   "label": "Japanese",
+   "url": "https://mylust.com/categories/japanese/[{page}/]"
+  },
+  {
+   "label": "Latina",
+   "url": "https://mylust.com/categories/latina/[{page}/]"
+  },
+  {
+   "label": "Lingerie",
+   "url": "https://mylust.com/categories/lingerie/[{page}/]"
+  },
+  {
+   "label": "Massage",
+   "url": "https://mylust.com/categories/massage/[{page}/]"
+  },
+  {
+   "label": "MILF",
+   "url": "https://mylust.com/categories/milf/[{page}/]"
+  },
+  {
+   "label": "Outdoor",
+   "url": "https://mylust.com/categories/outdoor/[{page}/]"
+  },
+  {
+   "label": "POV",
+   "url": "https://mylust.com/categories/pov/[{page}/]"
+  },
+  {
+   "label": "Public",
+   "url": "https://mylust.com/categories/public/[{page}/]"
+  },
+  {
+   "label": "Redhead",
+   "url": "https://mylust.com/categories/redhead/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-"
+}

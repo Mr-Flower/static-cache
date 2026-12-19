@@ -1,0 +1,23 @@
+{
+ "sitetag": "thotslife",
+ "base": "https://thotslife.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/thotslife.com?size=120",
+ "newUrl": "https://thotslife.com/[page/{page}/]",
+ "searchUrl": "https://thotslife.com/[page/{page}/]?s={q}",
+ "searchReplacer": "+",
+ "listDiv": "article.entry-tpl-grid",
+ "linkSelector": "a.g1-frame",
+ "imgSelector": "img",
+ "imgAttr": "data-src",
+ "stream": {
+  "regexes": [
+   "(https?://cdn\\d*\\.thotslife\\.com/[^\"'\\s<>]+\\.mp4)"
+  ],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {}
+}

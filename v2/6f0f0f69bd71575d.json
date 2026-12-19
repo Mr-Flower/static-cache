@@ -1,0 +1,191 @@
+{
+ "sitetag": "anyporn",
+ "base": "https://anyporn.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/anyporn.com?size=120",
+ "newUrl": "https://anyporn.com/newest/[{page}/]",
+ "mvUrl": "https://anyporn.com/popular/[{page}/]",
+ "searchUrl": "https://anyporn.com/search/?q={q}",
+ "searchReplacer": "-",
+ "listDiv": "div.item",
+ "linkSelector": "div.img a[href]",
+ "titleSelector": "img.thumb",
+ "titleAttr": "alt",
+ "imgSelector": "img.thumb",
+ "imgAttr": "data-original",
+ "previewAttr": "data-preview",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [
+   "(https?://[^\"'\\s]*/get_file/[^\"'\\s]*/\\d+(?:_\\d+p|_hq|_hd)?\\.mp4/?[^\"'\\s]*)"
+  ],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "18 Years Old",
+   "url": "https://anyporn.com/channel/18-years-old/[{page}/]"
+  },
+  {
+   "label": "Amateur",
+   "url": "https://anyporn.com/categories/amateur/[{page}/]"
+  },
+  {
+   "label": "Anal",
+   "url": "https://anyporn.com/categories/anal/[{page}/]"
+  },
+  {
+   "label": "Asian",
+   "url": "https://anyporn.com/categories/asian/[{page}/]"
+  },
+  {
+   "label": "Babes",
+   "url": "https://anyporn.com/channel/babes-network/[{page}/]"
+  },
+  {
+   "label": "BBW",
+   "url": "https://anyporn.com/categories/bbw/[{page}/]"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://anyporn.com/categories/bdsm/[{page}/]"
+  },
+  {
+   "label": "Big Boobs",
+   "url": "https://anyporn.com/search/big-boobs/[{page}/]"
+  },
+  {
+   "label": "Big Butts",
+   "url": "https://anyporn.com/search/big-butts/[{page}/]"
+  },
+  {
+   "label": "Big Cock",
+   "url": "https://anyporn.com/search/big-cock/[{page}/]"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://anyporn.com/categories/big-tits/[{page}/]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://anyporn.com/categories/blowjob/[{page}/]"
+  },
+  {
+   "label": "Brazilian",
+   "url": "https://anyporn.com/categories/brazilian/[{page}/]"
+  },
+  {
+   "label": "British",
+   "url": "https://anyporn.com/categories/british/[{page}/]"
+  },
+  {
+   "label": "Bukkake",
+   "url": "https://anyporn.com/categories/bukkake/[{page}/]"
+  },
+  {
+   "label": "Casting",
+   "url": "https://anyporn.com/categories/casting/[{page}/]"
+  },
+  {
+   "label": "College",
+   "url": "https://anyporn.com/categories/college/[{page}/]"
+  },
+  {
+   "label": "Couple",
+   "url": "https://anyporn.com/categories/couple/[{page}/]"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://anyporn.com/categories/creampie/[{page}/]"
+  },
+  {
+   "label": "Cuckold",
+   "url": "https://anyporn.com/categories/cuckold/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://anyporn.com/categories/cumshot/[{page}/]"
+  },
+  {
+   "label": "Czech",
+   "url": "https://anyporn.com/categories/czech/[{page}/]"
+  },
+  {
+   "label": "Deepthroat",
+   "url": "https://anyporn.com/categories/deepthroat/[{page}/]"
+  },
+  {
+   "label": "Double Penetration",
+   "url": "https://anyporn.com/categories/dp/[{page}/]"
+  },
+  {
+   "label": "Ebony",
+   "url": "https://anyporn.com/categories/ebony/[{page}/]"
+  },
+  {
+   "label": "Facial",
+   "url": "https://anyporn.com/categories/facial/[{page}/]"
+  },
+  {
+   "label": "Fetish",
+   "url": "https://anyporn.com/categories/fetish/[{page}/]"
+  },
+  {
+   "label": "Fisting",
+   "url": "https://anyporn.com/categories/fisting/[{page}/]"
+  },
+  {
+   "label": "French",
+   "url": "https://anyporn.com/categories/french/[{page}/]"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://anyporn.com/categories/gangbang/[{page}/]"
+  },
+  {
+   "label": "German",
+   "url": "https://anyporn.com/categories/german/[{page}/]"
+  },
+  {
+   "label": "Girlfriend",
+   "url": "https://anyporn.com/search/girlfriend/[{page}/]"
+  },
+  {
+   "label": "Group Sex",
+   "url": "https://anyporn.com/categories/group-sex/[{page}/]"
+  },
+  {
+   "label": "Hairy",
+   "url": "https://anyporn.com/categories/hairy/[{page}/]"
+  },
+  {
+   "label": "Handjob",
+   "url": "https://anyporn.com/categories/handjob/[{page}/]"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://anyporn.com/categories/hardcore/[{page}/]"
+  },
+  {
+   "label": "Homemade",
+   "url": "https://anyporn.com/categories/homemade/[{page}/]"
+  },
+  {
+   "label": "Indian",
+   "url": "https://anyporn.com/categories/indian/[{page}/]"
+  },
+  {
+   "label": "Interracial",
+   "url": "https://anyporn.com/categories/interracial/[{page}/]"
+  },
+  {
+   "label": "Italian",
+   "url": "https://anyporn.com/categories/italian/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-"
+}

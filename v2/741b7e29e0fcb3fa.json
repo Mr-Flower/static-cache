@@ -1,0 +1,103 @@
+{
+ "sitetag": "shesfreaky",
+ "base": "https://www.shesfreaky.com/",
+ "logo": "https://favicon.yandex.net/favicon/v2/shesfreaky.com?size=120",
+ "newUrl": "https://www.shesfreaky.com/videos/page{page}.html",
+ "mvUrl": "https://www.shesfreaky.com/videos/most-viewed/page{page}.html",
+ "hotUrl": "https://www.shesfreaky.com/videos/top-rated/page{page}.html",
+ "searchUrl": "https://www.shesfreaky.com/search/{q}?page={page}",
+ "searchReplacer": "+",
+ "listDiv": "div.video-card",
+ "linkSelector": "a[href*=/video/]",
+ "titleSelector": ".video-card-meta a",
+ "imgSelector": ".v-thumb img",
+ "imgAttr": "src",
+ "durationSelector": ".video-card-duration",
+ "previewSelector": ".v-thumb",
+ "previewAttr": "data-src",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "source[src*=.mp4]",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "Anal",
+   "url": "https://www.shesfreaky.com/channels/100/anal/page{page}.html"
+  },
+  {
+   "label": "Asian",
+   "url": "https://www.shesfreaky.com/channels/66/asian/page{page}.html"
+  },
+  {
+   "label": "BBW",
+   "url": "https://www.shesfreaky.com/channels/68/bbw/page{page}.html"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://www.shesfreaky.com/channels/92/big-tits/page{page}.html"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://www.shesfreaky.com/channels/115/cumshot/page{page}.html"
+  },
+  {
+   "label": "Feet",
+   "url": "https://www.shesfreaky.com/channels/110/feet/page{page}.html"
+  },
+  {
+   "label": "Fetish",
+   "url": "https://www.shesfreaky.com/channels/98/fetish/page{page}.html"
+  },
+  {
+   "label": "Group Sex",
+   "url": "https://www.shesfreaky.com/channels/96/group-sex/page{page}.html"
+  },
+  {
+   "label": "Hairy",
+   "url": "https://www.shesfreaky.com/channels/104/hairy/page{page}.html"
+  },
+  {
+   "label": "Indian",
+   "url": "https://www.shesfreaky.com/channels/83/indian/page{page}.html"
+  },
+  {
+   "label": "Interracial",
+   "url": "https://www.shesfreaky.com/channels/67/interracial/page{page}.html"
+  },
+  {
+   "label": "Latina",
+   "url": "https://www.shesfreaky.com/channels/65/latina/page{page}.html"
+  },
+  {
+   "label": "Lesbian",
+   "url": "https://www.shesfreaky.com/channels/69/lesbian/page{page}.html"
+  },
+  {
+   "label": "Masturbation",
+   "url": "https://www.shesfreaky.com/channels/102/masturbation/page{page}.html"
+  },
+  {
+   "label": "MILF",
+   "url": "https://www.shesfreaky.com/channels/80/milf/page{page}.html"
+  },
+  {
+   "label": "Party",
+   "url": "https://www.shesfreaky.com/channels/126/party/page{page}.html"
+  },
+  {
+   "label": "POV",
+   "url": "https://www.shesfreaky.com/channels/117/pov/page{page}.html"
+  },
+  {
+   "label": "Wife",
+   "url": "https://www.shesfreaky.com/channels/114/wife/page{page}.html"
+  }
+ ],
+ "categoryReplacer": "-"
+}

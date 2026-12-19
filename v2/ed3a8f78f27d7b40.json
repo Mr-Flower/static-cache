@@ -1,0 +1,174 @@
+{
+ "sitetag": "xfreehd",
+ "base": "https://beta.xfreehd.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/xfreehd.com?size=120",
+ "newUrl": "https://beta.xfreehd.com/videos?o=mr&page={page}",
+ "mvUrl": "https://beta.xfreehd.com/videos?o=mv&page={page}",
+ "hotUrl": "https://beta.xfreehd.com/videos?o=tr&page={page}",
+ "searchUrl": "https://beta.xfreehd.com/search?search_query={q}&search_type=videos&page={page}",
+ "searchReplacer": "+",
+ "listDiv": "div.vidthumbmoveobjects",
+ "linkSelector": "a.video-link",
+ "titleSelector": "span.video-title-new",
+ "imgSelector": "img.lazy",
+ "imgAttr": "data-src",
+ "durationSelector": "div.duration-new",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "excludeSelector": ".label-private",
+ "categories": [
+  {
+   "label": "Amateur",
+   "url": "https://beta.xfreehd.com/videos/amateur?page={page}"
+  },
+  {
+   "label": "Anal",
+   "url": "https://beta.xfreehd.com/videos/anal?page={page}"
+  },
+  {
+   "label": "Asian",
+   "url": "https://beta.xfreehd.com/videos/asian?page={page}"
+  },
+  {
+   "label": "Big Ass",
+   "url": "https://beta.xfreehd.com/videos/big-ass?page={page}"
+  },
+  {
+   "label": "Big Dick",
+   "url": "https://beta.xfreehd.com/videos/big-dick?page={page}"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://beta.xfreehd.com/videos/big-tits?page={page}"
+  },
+  {
+   "label": "Blonde",
+   "url": "https://beta.xfreehd.com/videos/blonde?page={page}"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://beta.xfreehd.com/videos/blowjob?page={page}"
+  },
+  {
+   "label": "Brunette",
+   "url": "https://beta.xfreehd.com/videos/brunette?page={page}"
+  },
+  {
+   "label": "Casting",
+   "url": "https://beta.xfreehd.com/videos/casting?page={page}"
+  },
+  {
+   "label": "College",
+   "url": "https://beta.xfreehd.com/videos/college?page={page}"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://beta.xfreehd.com/videos/creampie?page={page}"
+  },
+  {
+   "label": "Double Penetration",
+   "url": "https://beta.xfreehd.com/videos/double-penetration?page={page}"
+  },
+  {
+   "label": "Ebony",
+   "url": "https://beta.xfreehd.com/videos/ebony?page={page}"
+  },
+  {
+   "label": "Facial",
+   "url": "https://beta.xfreehd.com/videos/facial?page={page}"
+  },
+  {
+   "label": "Fetish",
+   "url": "https://beta.xfreehd.com/videos/fetish?page={page}"
+  },
+  {
+   "label": "French",
+   "url": "https://beta.xfreehd.com/videos/french?page={page}"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://beta.xfreehd.com/videos/gangbang?page={page}"
+  },
+  {
+   "label": "German",
+   "url": "https://beta.xfreehd.com/videos/german?page={page}"
+  },
+  {
+   "label": "Group Sex",
+   "url": "https://beta.xfreehd.com/videos/group-sex?page={page}"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://beta.xfreehd.com/videos/hardcore?page={page}"
+  },
+  {
+   "label": "Indian",
+   "url": "https://beta.xfreehd.com/videos/indian?page={page}"
+  },
+  {
+   "label": "Interracial",
+   "url": "https://beta.xfreehd.com/videos/interracial?page={page}"
+  },
+  {
+   "label": "Japanese",
+   "url": "https://beta.xfreehd.com/videos/japanese?page={page}"
+  },
+  {
+   "label": "Lesbian",
+   "url": "https://beta.xfreehd.com/videos/lesbian?page={page}"
+  },
+  {
+   "label": "Masturbation",
+   "url": "https://beta.xfreehd.com/videos/masturbation?page={page}"
+  },
+  {
+   "label": "MILF",
+   "url": "https://beta.xfreehd.com/videos/milf?page={page}"
+  },
+  {
+   "label": "Outdoor",
+   "url": "https://beta.xfreehd.com/videos/outdoor?page={page}"
+  },
+  {
+   "label": "POV",
+   "url": "https://beta.xfreehd.com/videos/pov?page={page}"
+  },
+  {
+   "label": "Russian",
+   "url": "https://beta.xfreehd.com/videos/russian?page={page}"
+  },
+  {
+   "label": "Small Tits",
+   "url": "https://beta.xfreehd.com/videos/small-tits?page={page}"
+  },
+  {
+   "label": "Solo",
+   "url": "https://beta.xfreehd.com/videos/solo?page={page}"
+  },
+  {
+   "label": "Teen",
+   "url": "https://beta.xfreehd.com/videos/teen?page={page}"
+  },
+  {
+   "label": "Threesome",
+   "url": "https://beta.xfreehd.com/videos/threesome?page={page}"
+  },
+  {
+   "label": "Toys",
+   "url": "https://beta.xfreehd.com/videos/toys?page={page}"
+  },
+  {
+   "label": "Vintage",
+   "url": "https://beta.xfreehd.com/videos/vintage?page={page}"
+  }
+ ],
+ "categoryReplacer": "-"
+}

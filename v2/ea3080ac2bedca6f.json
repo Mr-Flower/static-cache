@@ -1,0 +1,93 @@
+{
+  "sitetag": "shameless",
+  "base": "https://shameless.com",
+  "logo": "https://favicon.yandex.net/favicon/v2/shameless.com?size=120",
+  "newUrl": "https://shameless.com/latest-updates/{page}/",
+  "mvUrl": "https://shameless.com/most-popular/{page}/",
+  "hotUrl": "https://shameless.com/top-rated/{page}/",
+  "searchUrl": "https://shameless.com/search/{q}/?from_videos={page}",
+  "listDiv": "div.item",
+  "linkSelector": "a[href*=/videos/]",
+  "titleSelector": "a[title]",
+  "titleAttr": "title",
+  "imgSelector": "img.thumb",
+  "imgAttr": "data-original",
+  "durationSelector": "div.card-time",
+  "previewSelector": "img.thumb",
+  "previewAttr": "data-preview",
+  "stream": {
+    "regexes": [
+      "video(?:_alt)?_url\\d*\\s*:\\s*'([^']+)'",
+      "(https?://[^\"'\\s]*/get_file/[^\"'\\s]*\\.mp4/?[^\"'\\s]*)"
+    ],
+    "sourceSelector": "video source",
+    "sourceAttr": "src",
+    "iframeSelector": null
+  },
+  "searchReplacer": "-",
+  "pageStart": 1,
+  "pageStep": 1,
+  "cookies": {},
+  "categories": [
+    {
+      "label": "Arab Sex",
+      "url": "https://shameless.com/categories/arab-sex/{page}/"
+    },
+    {
+      "label": "BBW",
+      "url": "https://shameless.com/categories/bbw/{page}/"
+    },
+    {
+      "label": "Booty",
+      "url": "https://shameless.com/categories/booty/{page}/"
+    },
+    {
+      "label": "Butt",
+      "url": "https://shameless.com/categories/butt/{page}/"
+    },
+    {
+      "label": "Chubby",
+      "url": "https://shameless.com/categories/chubby/{page}/"
+    },
+    {
+      "label": "Feet",
+      "url": "https://shameless.com/categories/feet/{page}/"
+    },
+    {
+      "label": "Girlfriend",
+      "url": "https://shameless.com/categories/girlfriend/{page}/"
+    },
+    {
+      "label": "Granny",
+      "url": "https://shameless.com/categories/granny/{page}/"
+    },
+    {
+      "label": "Group Sex",
+      "url": "https://shameless.com/categories/group-sex/{page}/"
+    },
+    {
+      "label": "Hentai",
+      "url": "https://shameless.com/categories/hentai/{page}/"
+    },
+    {
+      "label": "Indian Sex",
+      "url": "https://shameless.com/categories/indian-sex/{page}/"
+    },
+    {
+      "label": "Kinky",
+      "url": "https://shameless.com/categories/kinky/{page}/"
+    },
+    {
+      "label": "Latina Sex",
+      "url": "https://shameless.com/categories/latina-sex/{page}/"
+    },
+    {
+      "label": "Pantyhose",
+      "url": "https://shameless.com/categories/pantyhose/{page}/"
+    },
+    {
+      "label": "Pissing",
+      "url": "https://shameless.com/categories/pissing/{page}/"
+    }
+  ]
+}

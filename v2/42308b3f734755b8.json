@@ -1,0 +1,32 @@
+{
+  "sitetag": "filmpornoitaliano",
+  "base": "https://filmpornoitaliano.org",
+  "newUrl": "https://filmpornoitaliano.org/[page/{page}/]?s=",
+  "mvUrl": "https://filmpornoitaliano.org/[page/{page}/]?filter=most-viewed",
+  "searchUrl": "https://filmpornoitaliano.org/[page/{page}/]?s={q}",
+  "searchReplacer": "+",
+  "pageStart": 1,
+  "pageStep": 1,
+  "listDiv": "main article.thumb-block",
+  "linkSelector": "a[href]",
+  "titleSelector": "header.entry-header span",
+  "imgSelector": "img.video-main-thumb",
+  "imgAttr": "src",
+  "durationSelector": "span.duration",
+  "detailsCast": "#video-actors a:not([href$='/actor/anale/']):not([href$='/actor/doppia-penetrazione/']):not([href$='/actor/grandi-peni/']):not([href$='/actor/interrazziale/']):not([href$='/actor/orgia/']):not([href$='/actor/pornografia-italiana/']):not([href$='/actor/tatuaggi/'])",
+  "stream": {
+    "postApiUrl": "https://vidara.to/api/stream",
+    "postApiBody": "{\"filecode\":\"{id}\"}",
+    "postApiIdRegex": "vidara\\.to/e/([A-Za-z0-9]+)",
+    "postApiJsonField": "streaming_url",
+    "iframeSelector": "iframe[src*=xvideos.com/embedframe]",
+    "regexes": [
+      "setVideoHLS\\('([^']+)'",
+      "(https?:[^\"'\\s]+\\.m3u8[^\"'\\s]*)",
+      "(https?:[^\"'\\s]+\\.mp4[^\"'\\s]*)"
+    ],
+    "sourceSelector": "video source",
+    "sourceAttr": "src"
+  },
+  "diagnosticsSkipStream": true
+}

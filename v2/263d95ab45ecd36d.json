@@ -1,0 +1,189 @@
+{
+ "sitetag": "xcafe",
+ "base": "https://xcafe.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/xcafe.com?size=120",
+ "newUrl": "https://xcafe.com/latest-updates/[{page}/]",
+ "mvUrl": "https://xcafe.com/most-popular/[{page}/]",
+ "hotUrl": "https://xcafe.com/top-rated/[{page}/]",
+ "searchUrl": "https://xcafe.com/videos/{q}/[{page}/]",
+ "searchReplacer": "-",
+ "listDiv": "li[data-video_id]",
+ "linkSelector": "a.popfire",
+ "titleSelector": "span.title",
+ "imgSelector": "img",
+ "imgAttr": "src",
+ "durationSelector": "span.time",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "Amateur",
+   "url": "https://xcafe.com/videos/amateur/[{page}/]"
+  },
+  {
+   "label": "Anal",
+   "url": "https://xcafe.com/videos/anal/[{page}/]"
+  },
+  {
+   "label": "Arab",
+   "url": "https://xcafe.com/videos/arab/[{page}/]"
+  },
+  {
+   "label": "Asian",
+   "url": "https://xcafe.com/videos/asian/[{page}/]"
+  },
+  {
+   "label": "BBW",
+   "url": "https://xcafe.com/videos/bbw/[{page}/]"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://xcafe.com/videos/bdsm/[{page}/]"
+  },
+  {
+   "label": "Big Ass",
+   "url": "https://xcafe.com/videos/big-ass/[{page}/]"
+  },
+  {
+   "label": "Big Boobs",
+   "url": "https://xcafe.com/videos/big-boobs/[{page}/]"
+  },
+  {
+   "label": "Big Cock",
+   "url": "https://xcafe.com/videos/big-cock/[{page}/]"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://xcafe.com/videos/big-tits/[{page}/]"
+  },
+  {
+   "label": "Blonde",
+   "url": "https://xcafe.com/videos/blonde/[{page}/]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://xcafe.com/videos/blowjob/[{page}/]"
+  },
+  {
+   "label": "Brazilian",
+   "url": "https://xcafe.com/videos/brazilian/[{page}/]"
+  },
+  {
+   "label": "British",
+   "url": "https://xcafe.com/videos/british/[{page}/]"
+  },
+  {
+   "label": "Brunette",
+   "url": "https://xcafe.com/videos/brunette/[{page}/]"
+  },
+  {
+   "label": "Bukkake",
+   "url": "https://xcafe.com/videos/bukkake/[{page}/]"
+  },
+  {
+   "label": "Casting",
+   "url": "https://xcafe.com/videos/casting/[{page}/]"
+  },
+  {
+   "label": "College",
+   "url": "https://xcafe.com/videos/college/[{page}/]"
+  },
+  {
+   "label": "Compilation",
+   "url": "https://xcafe.com/videos/compilation/[{page}/]"
+  },
+  {
+   "label": "Couple",
+   "url": "https://xcafe.com/videos/couple/[{page}/]"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://xcafe.com/videos/creampie/[{page}/]"
+  },
+  {
+   "label": "Cuckold",
+   "url": "https://xcafe.com/videos/cuckold/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://xcafe.com/videos/cumshot/[{page}/]"
+  },
+  {
+   "label": "Czech",
+   "url": "https://xcafe.com/videos/czech/[{page}/]"
+  },
+  {
+   "label": "Deepthroat",
+   "url": "https://xcafe.com/videos/deepthroat/[{page}/]"
+  },
+  {
+   "label": "Double Penetration",
+   "url": "https://xcafe.com/videos/double-penetration/[{page}/]"
+  },
+  {
+   "label": "Facial",
+   "url": "https://xcafe.com/videos/facial/[{page}/]"
+  },
+  {
+   "label": "Feet",
+   "url": "https://xcafe.com/videos/feet/[{page}/]"
+  },
+  {
+   "label": "Fetish",
+   "url": "https://xcafe.com/videos/fetish/[{page}/]"
+  },
+  {
+   "label": "Fisting",
+   "url": "https://xcafe.com/videos/fisting/[{page}/]"
+  },
+  {
+   "label": "French",
+   "url": "https://xcafe.com/videos/french/[{page}/]"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://xcafe.com/videos/gangbang/[{page}/]"
+  },
+  {
+   "label": "German",
+   "url": "https://xcafe.com/videos/german/[{page}/]"
+  },
+  {
+   "label": "Girlfriend",
+   "url": "https://xcafe.com/videos/girlfriend/[{page}/]"
+  },
+  {
+   "label": "Group Sex",
+   "url": "https://xcafe.com/videos/group-sex/[{page}/]"
+  },
+  {
+   "label": "Hairy",
+   "url": "https://xcafe.com/videos/hairy/[{page}/]"
+  },
+  {
+   "label": "Handjob",
+   "url": "https://xcafe.com/videos/handjob/[{page}/]"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://xcafe.com/videos/hardcore/[{page}/]"
+  },
+  {
+   "label": "Homemade",
+   "url": "https://xcafe.com/videos/homemade/[{page}/]"
+  },
+  {
+   "label": "Indian",
+   "url": "https://xcafe.com/videos/indian/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-"
+}

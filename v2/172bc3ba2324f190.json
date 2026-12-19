@@ -1,0 +1,190 @@
+{
+ "sitetag": "porntry",
+ "base": "https://www.porntry.com",
+ "logo": "https://www.porntry.com/apple-touch-icon.png",
+ "newUrl": "https://www.porntry.com/latest-updates/[{page}/]",
+ "mvUrl": "https://www.porntry.com/most-popular/[{page}/]",
+ "hotUrl": "https://www.porntry.com/top-rated/[{page}/]",
+ "searchUrl": "https://www.porntry.com/search/{q}/[{page}/]",
+ "searchReplacer": "-",
+ "listDiv": "div.thumb.item",
+ "linkSelector": "a.thumb__top",
+ "titleSelector": ".thumb__title span",
+ "imgSelector": "img",
+ "imgAttr": "src",
+ "durationSelector": "span.thumb__duration",
+ "previewAttr": "data-preview",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "18 Years Old",
+   "url": "https://www.porntry.com/categories/18-years-old/[{page}/]"
+  },
+  {
+   "label": "Amateur",
+   "url": "https://www.porntry.com/categories/amateur/[{page}/]"
+  },
+  {
+   "label": "Anal",
+   "url": "https://www.porntry.com/categories/anal/[{page}/]"
+  },
+  {
+   "label": "Arab",
+   "url": "https://www.porntry.com/categories/arab/[{page}/]"
+  },
+  {
+   "label": "Asian",
+   "url": "https://www.porntry.com/categories/asian/[{page}/]"
+  },
+  {
+   "label": "Babes",
+   "url": "https://www.porntry.com/categories/babes/[{page}/]"
+  },
+  {
+   "label": "BBW",
+   "url": "https://www.porntry.com/categories/bbw/[{page}/]"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://www.porntry.com/categories/bdsm/[{page}/]"
+  },
+  {
+   "label": "Big Ass",
+   "url": "https://www.porntry.com/categories/big-ass/[{page}/]"
+  },
+  {
+   "label": "Big Boobs",
+   "url": "https://www.porntry.com/categories/big-boobs/[{page}/]"
+  },
+  {
+   "label": "Big Butts",
+   "url": "https://www.porntry.com/categories/big-butts/[{page}/]"
+  },
+  {
+   "label": "Big Cock",
+   "url": "https://www.porntry.com/categories/big-cock/[{page}/]"
+  },
+  {
+   "label": "Big Dick",
+   "url": "https://www.porntry.com/categories/big-dick/[{page}/]"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://www.porntry.com/categories/big-tits2/[{page}/]"
+  },
+  {
+   "label": "Blonde",
+   "url": "https://www.porntry.com/categories/blonde/[{page}/]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://www.porntry.com/categories/blowjob/[{page}/]"
+  },
+  {
+   "label": "Brazilian",
+   "url": "https://www.porntry.com/categories/brazilian/[{page}/]"
+  },
+  {
+   "label": "British",
+   "url": "https://www.porntry.com/categories/british/[{page}/]"
+  },
+  {
+   "label": "Brunette",
+   "url": "https://www.porntry.com/categories/brunette/[{page}/]"
+  },
+  {
+   "label": "Bukkake",
+   "url": "https://www.porntry.com/categories/bukkake/[{page}/]"
+  },
+  {
+   "label": "Casting",
+   "url": "https://www.porntry.com/categories/casting/[{page}/]"
+  },
+  {
+   "label": "College",
+   "url": "https://www.porntry.com/categories/college/[{page}/]"
+  },
+  {
+   "label": "Compilation",
+   "url": "https://www.porntry.com/categories/compilation/[{page}/]"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://www.porntry.com/categories/creampie/[{page}/]"
+  },
+  {
+   "label": "Cuckold",
+   "url": "https://www.porntry.com/categories/cuckold/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://www.porntry.com/categories/cumshot/[{page}/]"
+  },
+  {
+   "label": "Czech",
+   "url": "https://www.porntry.com/categories/czech/[{page}/]"
+  },
+  {
+   "label": "Deepthroat",
+   "url": "https://www.porntry.com/categories/deepthroat/[{page}/]"
+  },
+  {
+   "label": "Double Penetration",
+   "url": "https://www.porntry.com/categories/double-penetration2/[{page}/]"
+  },
+  {
+   "label": "Ebony",
+   "url": "https://www.porntry.com/categories/ebony/[{page}/]"
+  },
+  {
+   "label": "Facial",
+   "url": "https://www.porntry.com/categories/facial/[{page}/]"
+  },
+  {
+   "label": "Feet",
+   "url": "https://www.porntry.com/categories/feet/[{page}/]"
+  },
+  {
+   "label": "Fetish",
+   "url": "https://www.porntry.com/categories/fetish/[{page}/]"
+  },
+  {
+   "label": "Fisting",
+   "url": "https://www.porntry.com/categories/fisting/[{page}/]"
+  },
+  {
+   "label": "French",
+   "url": "https://www.porntry.com/categories/french/[{page}/]"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://www.porntry.com/categories/gangbang/[{page}/]"
+  },
+  {
+   "label": "German",
+   "url": "https://www.porntry.com/categories/german/[{page}/]"
+  },
+  {
+   "label": "Group Sex",
+   "url": "https://www.porntry.com/categories/group-sex/[{page}/]"
+  },
+  {
+   "label": "Hairy",
+   "url": "https://www.porntry.com/categories/hairy/[{page}/]"
+  },
+  {
+   "label": "Handjob",
+   "url": "https://www.porntry.com/categories/handjob/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-"
+}

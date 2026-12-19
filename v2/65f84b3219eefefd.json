@@ -1,0 +1,197 @@
+{
+ "sitetag": "pornone",
+ "base": "https://pornone.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/pornone.com?size=120",
+ "newUrl": "https://pornone.com/newest/[{page}/]",
+ "mvUrl": "https://pornone.com/views/[{page}/]",
+ "hotUrl": "https://pornone.com/rating/[{page}/]",
+ "searchUrl": "https://pornone.com/search?q={q}&page={page}",
+ "searchReplacer": "+",
+ "listDiv": "a.videocard",
+ "linkSelector": "a.videocard[href*=pornone.com/]",
+ "linkRegex": "#.*$",
+ "linkReplace": "",
+ "titleSelector": "div.videotitle",
+ "imgSelector": "img.thumbimg",
+ "imgAttr": "data-src",
+ "durationSelector": "span.durlabel",
+ "previewImageTemplate": "{id}b{n}.jpg",
+ "previewIdSelector": "img.thumbimg",
+ "previewIdAttr": "data-path",
+ "previewIdRegex": "^(https?://.+/)$",
+ "previewImageCount": 15,
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "previewNumbersAttr": "data-thumbs",
+ "categories": [
+  {
+   "label": "Amateur",
+   "url": "https://pornone.com/amateur/[{page}/]"
+  },
+  {
+   "label": "Anal",
+   "url": "https://pornone.com/anal/[{page}/]"
+  },
+  {
+   "label": "Arab",
+   "url": "https://pornone.com/arab/[{page}/]"
+  },
+  {
+   "label": "Asian",
+   "url": "https://pornone.com/asian/[{page}/]"
+  },
+  {
+   "label": "Babes",
+   "url": "https://pornone.com/babes/[{page}/]"
+  },
+  {
+   "label": "BBW",
+   "url": "https://pornone.com/bbw/[{page}/]"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://pornone.com/bdsm/[{page}/]"
+  },
+  {
+   "label": "Big Boobs",
+   "url": "https://pornone.com/big-boobs/[{page}/]"
+  },
+  {
+   "label": "Big Dick",
+   "url": "https://pornone.com/big-dick/[{page}/]"
+  },
+  {
+   "label": "Blonde",
+   "url": "https://pornone.com/blonde/[{page}/]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://pornone.com/blowjob/[{page}/]"
+  },
+  {
+   "label": "Brazilian",
+   "url": "https://pornone.com/brazilian/[{page}/]"
+  },
+  {
+   "label": "British",
+   "url": "https://pornone.com/british/[{page}/]"
+  },
+  {
+   "label": "Brunette",
+   "url": "https://pornone.com/brunette/[{page}/]"
+  },
+  {
+   "label": "Bukkake",
+   "url": "https://pornone.com/bukkake/[{page}/]"
+  },
+  {
+   "label": "College",
+   "url": "https://pornone.com/college/[{page}/]"
+  },
+  {
+   "label": "Compilation",
+   "url": "https://pornone.com/compilation/[{page}/]"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://pornone.com/creampie/[{page}/]"
+  },
+  {
+   "label": "Cuckold",
+   "url": "https://pornone.com/cuckold/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://pornone.com/cumshot/[{page}/]"
+  },
+  {
+   "label": "Czech",
+   "url": "https://pornone.com/czech/[{page}/]"
+  },
+  {
+   "label": "Deepthroat",
+   "url": "https://pornone.com/deepthroat/[{page}/]"
+  },
+  {
+   "label": "Double Penetration",
+   "url": "https://pornone.com/double-penetration/[{page}/]"
+  },
+  {
+   "label": "Ebony",
+   "url": "https://pornone.com/ebony/[{page}/]"
+  },
+  {
+   "label": "Facial",
+   "url": "https://pornone.com/facial/[{page}/]"
+  },
+  {
+   "label": "Feet",
+   "url": "https://pornone.com/feet/[{page}/]"
+  },
+  {
+   "label": "Fetish",
+   "url": "https://pornone.com/fetish/[{page}/]"
+  },
+  {
+   "label": "French",
+   "url": "https://pornone.com/french/[{page}/]"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://pornone.com/gangbang/[{page}/]"
+  },
+  {
+   "label": "German",
+   "url": "https://pornone.com/german/[{page}/]"
+  },
+  {
+   "label": "Group Sex",
+   "url": "https://pornone.com/group-sex/[{page}/]"
+  },
+  {
+   "label": "Hairy",
+   "url": "https://pornone.com/hairy/[{page}/]"
+  },
+  {
+   "label": "Handjob",
+   "url": "https://pornone.com/handjob/[{page}/]"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://pornone.com/hardcore/[{page}/]"
+  },
+  {
+   "label": "Homemade",
+   "url": "https://pornone.com/homemade/[{page}/]"
+  },
+  {
+   "label": "Indian",
+   "url": "https://pornone.com/indian/[{page}/]"
+  },
+  {
+   "label": "Interracial",
+   "url": "https://pornone.com/interracial/[{page}/]"
+  },
+  {
+   "label": "Italian",
+   "url": "https://pornone.com/italian/[{page}/]"
+  },
+  {
+   "label": "Japanese",
+   "url": "https://pornone.com/japanese/[{page}/]"
+  },
+  {
+   "label": "Lesbian",
+   "url": "https://pornone.com/lesbian/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-"
+}

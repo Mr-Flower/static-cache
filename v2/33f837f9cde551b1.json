@@ -1,0 +1,19 @@
+{
+  "sitetag": "onlyporn",
+  "base": "https://www.onlyporn.tube",
+  "logo": "https://www.onlyporn.tube/static/images/favicons/apple-touch-icon.png",
+  "newUrl": "https://www.onlyporn.tube/api/json/videos2/14400/str/latest-updates/60/..{page}.all...jsond",
+  "mvUrl": "https://www.onlyporn.tube/api/json/videos2/14400/str/most-popular/60/..{page}.all...jsond",
+  "hotUrl": "https://www.onlyporn.tube/api/json/videos2/14400/str/top-rated/60/..{page}.all...jsond",
+  "searchUrl": "https://www.onlyporn.tube/api/videos2.php?params=14400/str/relevance/60/search..{page}.all..&s={q}",
+  "searchReplacer": "+",
+  "categoryReplacer": "-",
+  "pageStart": 1,
+  "pageStep": 1,
+  "listDiv": "unused",
+  "txxxApi": true,
+  "stream": {
+    "mirrorHostRegex": "onlyporn(\\d+)\\.znvcdn\\.com",
+    "mirrorHostMax": 5
+  }
+}

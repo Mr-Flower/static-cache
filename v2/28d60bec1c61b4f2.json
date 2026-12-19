@@ -1,0 +1,112 @@
+{
+ "sitetag": "camgirlfap",
+ "base": "https://camgirlfap.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/camgirlfap.com?size=120",
+ "newUrl": "https://camgirlfap.com/latest-updates/[{page}/]",
+ "mvUrl": "https://camgirlfap.com/most-popular/[{page}/]",
+ "hotUrl": "https://camgirlfap.com/top-rated/[{page}/]",
+ "searchUrl": "https://camgirlfap.com/search/{q}/?mode=async&function=get_block&block_id=list_videos_videos_list_search_result&q={q}&from_videos={page}",
+ "searchReplacer": "-",
+ "listDiv": "div.thumb.item",
+ "excludeSelector": "span.line-private",
+ "linkSelector": "a[href*=/video/]",
+ "titleSelector": "div.title",
+ "imgSelector": "img",
+ "imgAttr": "data-original",
+ "durationSelector": "div.time",
+ "previewAttr": "data-preview",
+ "idOrder": "link",
+ "performer": {
+  "url": "https://camgirlfap.com/models/{id}/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}",
+  "linkSelector": "a[href*=/models/]",
+  "idRegex": "/models/([^/?#]+)"
+ },
+ "stream": {
+  "regexes": [
+   "video(?:_alt)?_url\\d*\\s*:\\s*'([^']+)'",
+   "(https?://[^\"'\\s]*/get_file/[^\"'\\s]*\\.mp4/?[^\"'\\s]*)"
+  ],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null,
+  "timeoutSeconds": 30
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "amateur.tv",
+   "url": "https://camgirlfap.com/categories/amateur-tv/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "BongaCams",
+   "url": "https://camgirlfap.com/categories/bongacams/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "cam4",
+   "url": "https://camgirlfap.com/categories/cam4/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "Camsoda",
+   "url": "https://camgirlfap.com/categories/camsoda/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "Chaturbate",
+   "url": "https://camgirlfap.com/categories/chaturbate/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "dreamcam",
+   "url": "https://camgirlfap.com/categories/dreamcam/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "Fansly",
+   "url": "https://camgirlfap.com/categories/fansly/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "fantrie",
+   "url": "https://camgirlfap.com/categories/fantrie/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "Flirt4Free",
+   "url": "https://camgirlfap.com/categories/flirt4free/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "manyvids",
+   "url": "https://camgirlfap.com/categories/manyvids/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "MyFreeCams",
+   "url": "https://camgirlfap.com/categories/myfreecams/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "onlyfans",
+   "url": "https://camgirlfap.com/categories/onlyfans/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "patreon",
+   "url": "https://camgirlfap.com/categories/patreon/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "premium",
+   "url": "https://camgirlfap.com/categories/premium/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "sakuralive",
+   "url": "https://camgirlfap.com/categories/sakuralive/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "showup",
+   "url": "https://camgirlfap.com/categories/showup/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "Streamate",
+   "url": "https://camgirlfap.com/categories/streamate/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  },
+  {
+   "label": "stripchat",
+   "url": "https://camgirlfap.com/categories/stripchat/?mode=async&function=get_block&block_id=list_videos_common_videos_list&sort_by=post_date&from={page}"
+  }
+ ],
+ "categoryReplacer": "-"
+}

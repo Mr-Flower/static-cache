@@ -1,0 +1,173 @@
+{
+ "sitetag": "xtits",
+ "base": "https://www.xtits.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/xtits.com?size=120",
+ "newUrl": "https://www.xtits.com/latest-updates/[{page}/]",
+ "mvUrl": "https://www.xtits.com/most-popular/[{page}/]",
+ "hotUrl": "https://www.xtits.com/top-rated/[{page}/]",
+ "searchUrl": "https://www.xtits.com/search/{q}/?from_videos={page}",
+ "searchReplacer": "-",
+ "listDiv": "div.item.thumb-item",
+ "linkSelector": "a.link[href*=/videos/]",
+ "imgSelector": "img.thumb",
+ "imgAttr": "data-original",
+ "previewSelector": "a[vthumb]",
+ "previewAttr": "vthumb",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [
+   "video(?:_alt)?_url\\d*\\s*:\\s*'([^']+)'",
+   "(https?://[^\"'\\s]*/get_file/[^\"'\\s]*\\.mp4/?[^\"'\\s]*)"
+  ],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "Amateur",
+   "url": "https://www.xtits.com/categories/amateur/[{page}/]"
+  },
+  {
+   "label": "Anal",
+   "url": "https://www.xtits.com/categories/anal/[{page}/]"
+  },
+  {
+   "label": "Babes",
+   "url": "https://www.xtits.com/categories/babes/[{page}/]"
+  },
+  {
+   "label": "BBW",
+   "url": "https://www.xtits.com/categories/bbw/[{page}/]"
+  },
+  {
+   "label": "Big Ass",
+   "url": "https://www.xtits.com/categories/big-ass/[{page}/]"
+  },
+  {
+   "label": "Big Cock",
+   "url": "https://www.xtits.com/categories/big-cock/[{page}/]"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://www.xtits.com/categories/big-tits/[{page}/]"
+  },
+  {
+   "label": "Blonde",
+   "url": "https://www.xtits.com/categories/blonde/[{page}/]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://www.xtits.com/categories/blowjob/[{page}/]"
+  },
+  {
+   "label": "Brunette",
+   "url": "https://www.xtits.com/categories/brunette/[{page}/]"
+  },
+  {
+   "label": "Casting",
+   "url": "https://www.xtits.com/categories/casting/[{page}/]"
+  },
+  {
+   "label": "Compilation",
+   "url": "https://www.xtits.com/categories/compilation/[{page}/]"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://www.xtits.com/categories/creampie/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://www.xtits.com/categories/cumshot/[{page}/]"
+  },
+  {
+   "label": "Czech",
+   "url": "https://www.xtits.com/categories/czech/[{page}/]"
+  },
+  {
+   "label": "Deepthroat",
+   "url": "https://www.xtits.com/categories/deepthroat/[{page}/]"
+  },
+  {
+   "label": "Facial",
+   "url": "https://www.xtits.com/categories/facial/[{page}/]"
+  },
+  {
+   "label": "German",
+   "url": "https://www.xtits.com/categories/german/[{page}/]"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://www.xtits.com/categories/hardcore/[{page}/]"
+  },
+  {
+   "label": "Homemade",
+   "url": "https://www.xtits.com/categories/homemade/[{page}/]"
+  },
+  {
+   "label": "Interracial",
+   "url": "https://www.xtits.com/categories/interracial/[{page}/]"
+  },
+  {
+   "label": "Japanese",
+   "url": "https://www.xtits.com/categories/japanese/[{page}/]"
+  },
+  {
+   "label": "Latina",
+   "url": "https://www.xtits.com/categories/latina/[{page}/]"
+  },
+  {
+   "label": "Lingerie",
+   "url": "https://www.xtits.com/categories/lingerie/[{page}/]"
+  },
+  {
+   "label": "Masturbation",
+   "url": "https://www.xtits.com/categories/masturbation/[{page}/]"
+  },
+  {
+   "label": "MILF",
+   "url": "https://www.xtits.com/categories/milf/[{page}/]"
+  },
+  {
+   "label": "Party",
+   "url": "https://www.xtits.com/categories/party/[{page}/]"
+  },
+  {
+   "label": "POV",
+   "url": "https://www.xtits.com/categories/pov/[{page}/]"
+  },
+  {
+   "label": "Redhead",
+   "url": "https://www.xtits.com/categories/redhead/[{page}/]"
+  },
+  {
+   "label": "Russian",
+   "url": "https://www.xtits.com/categories/russian/[{page}/]"
+  },
+  {
+   "label": "Small Tits",
+   "url": "https://www.xtits.com/categories/small-tits/[{page}/]"
+  },
+  {
+   "label": "Solo",
+   "url": "https://www.xtits.com/categories/solo/[{page}/]"
+  },
+  {
+   "label": "Toys",
+   "url": "https://www.xtits.com/categories/toys/[{page}/]"
+  },
+  {
+   "label": "Vintage",
+   "url": "https://www.xtits.com/categories/vintage/[{page}/]"
+  },
+  {
+   "label": "Wife",
+   "url": "https://www.xtits.com/categories/wife/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-",
+ "durationSelector": "span.time"
+}

@@ -1,0 +1,27 @@
+{
+ "sitetag": "okxxx",
+ "base": "https://ok.xxx",
+ "logo": "https://favicon.yandex.net/favicon/v2/ok.xxx?size=120",
+ "newUrl": "https://ok.xxx/[{page}/]",
+ "mvUrl": "https://ok.xxx/popular/[{page}/]",
+ "hotUrl": "https://ok.xxx/trending/[{page}/]",
+ "searchUrl": "https://ok.xxx/search/{q}/[{page}/]",
+ "searchReplacer": "-",
+ "listDiv": "div.thumb-bl-video",
+ "linkSelector": "a[href*=/video/]",
+ "imgSelector": "img.thumb",
+ "imgAttr": "data-original",
+ "previewAttr": "data-preview-custom",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null,
+  "hls": true
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "durationSelector": "ul.video-meta li span"
+}

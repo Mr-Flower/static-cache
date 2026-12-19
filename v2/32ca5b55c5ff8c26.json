@@ -1,0 +1,192 @@
+{
+ "sitetag": "justporn",
+ "base": "https://www.justporn.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/justporn.com?size=120",
+ "newUrl": "https://www.justporn.com/latest-updates/[{page}/]",
+ "mvUrl": "https://www.justporn.com/most-popular/[{page}/]",
+ "hotUrl": "https://www.justporn.com/top-rated/[{page}/]",
+ "searchUrl": "https://www.justporn.com/search/{q}/?from_videos={page}",
+ "searchReplacer": "-",
+ "listDiv": "div.thumb.item",
+ "linkSelector": "a[href*=/video/]",
+ "imgSelector": "img",
+ "imgAttr": "data-original",
+ "durationSelector": "div.time",
+ "previewAttr": "data-preview",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [
+   "video(?:_alt)?_url\\d*\\s*:\\s*'([^']+)'",
+   "(https?://[^\"'\\s]*/get_file/[^\"'\\s]*\\.mp4/?[^\"'\\s]*)"
+  ],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "Amateur",
+   "url": "https://www.justporn.com/categories/amateur/[{page}/]"
+  },
+  {
+   "label": "Anal",
+   "url": "https://www.justporn.com/categories/anal/[{page}/]"
+  },
+  {
+   "label": "Arab",
+   "url": "https://www.justporn.com/categories/arab/[{page}/]"
+  },
+  {
+   "label": "Asian",
+   "url": "https://www.justporn.com/categories/asian/[{page}/]"
+  },
+  {
+   "label": "Babes",
+   "url": "https://www.justporn.com/sites/babes/[{page}/]"
+  },
+  {
+   "label": "BBW",
+   "url": "https://www.justporn.com/categories/bbw/[{page}/]"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://www.justporn.com/categories/bdsm/[{page}/]"
+  },
+  {
+   "label": "Big Ass",
+   "url": "https://www.justporn.com/categories/big-ass/[{page}/]"
+  },
+  {
+   "label": "Big Boobs",
+   "url": "https://www.justporn.com/tags/big-boobs/[{page}/]"
+  },
+  {
+   "label": "Big Cock",
+   "url": "https://www.justporn.com/tags/big-cock/[{page}/]"
+  },
+  {
+   "label": "Big Dick",
+   "url": "https://www.justporn.com/categories/big-dick/[{page}/]"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://www.justporn.com/categories/big-tits/[{page}/]"
+  },
+  {
+   "label": "Blonde",
+   "url": "https://www.justporn.com/categories/blonde/[{page}/]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://www.justporn.com/categories/blowjob/[{page}/]"
+  },
+  {
+   "label": "Brazilian",
+   "url": "https://www.justporn.com/categories/brazilian/[{page}/]"
+  },
+  {
+   "label": "British",
+   "url": "https://www.justporn.com/categories/british/[{page}/]"
+  },
+  {
+   "label": "Brunette",
+   "url": "https://www.justporn.com/categories/brunette/[{page}/]"
+  },
+  {
+   "label": "Bukkake",
+   "url": "https://www.justporn.com/categories/bukkake/[{page}/]"
+  },
+  {
+   "label": "Casting",
+   "url": "https://www.justporn.com/categories/casting/[{page}/]"
+  },
+  {
+   "label": "College",
+   "url": "https://www.justporn.com/categories/college/[{page}/]"
+  },
+  {
+   "label": "Compilation",
+   "url": "https://www.justporn.com/categories/compilation/[{page}/]"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://www.justporn.com/categories/creampie/[{page}/]"
+  },
+  {
+   "label": "Cuckold",
+   "url": "https://www.justporn.com/categories/cuckold/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://www.justporn.com/categories/cumshot/[{page}/]"
+  },
+  {
+   "label": "Czech",
+   "url": "https://www.justporn.com/categories/czech/[{page}/]"
+  },
+  {
+   "label": "Deepthroat",
+   "url": "https://www.justporn.com/categories/deepthroat/[{page}/]"
+  },
+  {
+   "label": "Double Penetration",
+   "url": "https://www.justporn.com/categories/double-penetration/[{page}/]"
+  },
+  {
+   "label": "Ebony",
+   "url": "https://www.justporn.com/categories/ebony/[{page}/]"
+  },
+  {
+   "label": "Facial",
+   "url": "https://www.justporn.com/categories/facial/[{page}/]"
+  },
+  {
+   "label": "Fetish",
+   "url": "https://www.justporn.com/categories/fetish/[{page}/]"
+  },
+  {
+   "label": "Fisting",
+   "url": "https://www.justporn.com/categories/fisting/[{page}/]"
+  },
+  {
+   "label": "French",
+   "url": "https://www.justporn.com/categories/french/[{page}/]"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://www.justporn.com/categories/gangbang/[{page}/]"
+  },
+  {
+   "label": "German",
+   "url": "https://www.justporn.com/categories/german/[{page}/]"
+  },
+  {
+   "label": "Group Sex",
+   "url": "https://www.justporn.com/categories/group-sex/[{page}/]"
+  },
+  {
+   "label": "Hairy",
+   "url": "https://www.justporn.com/categories/hairy/[{page}/]"
+  },
+  {
+   "label": "Handjob",
+   "url": "https://www.justporn.com/categories/handjob/[{page}/]"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://www.justporn.com/categories/hardcore/[{page}/]"
+  },
+  {
+   "label": "Homemade",
+   "url": "https://www.justporn.com/categories/homemade/[{page}/]"
+  },
+  {
+   "label": "Indian",
+   "url": "https://www.justporn.com/categories/indian/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-"
+}

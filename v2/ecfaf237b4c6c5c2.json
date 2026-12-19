@@ -1,0 +1,190 @@
+{
+ "sitetag": "xxxfiles",
+ "base": "https://www.xxxfiles.com",
+ "logo": "https://www.xxxfiles.com/apple-touch-icon.png",
+ "newUrl": "https://www.xxxfiles.com/latest-updates/[{page}/]",
+ "mvUrl": "https://www.xxxfiles.com/most-popular/[{page}/]",
+ "hotUrl": "https://www.xxxfiles.com/top-rated/[{page}/]",
+ "searchUrl": "https://www.xxxfiles.com/search/{q}/[{page}/]",
+ "searchReplacer": "-",
+ "listDiv": "div.thumb.item",
+ "linkSelector": "a.thumb__top",
+ "titleSelector": ".thumb__title span",
+ "imgSelector": "img",
+ "imgAttr": "src",
+ "durationSelector": "span.thumb__duration",
+ "previewAttr": "data-preview",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "18 Years Old",
+   "url": "https://www.xxxfiles.com/categories/18-years-old/[{page}/]"
+  },
+  {
+   "label": "Amateur",
+   "url": "https://www.xxxfiles.com/categories/amateur/[{page}/]"
+  },
+  {
+   "label": "Anal",
+   "url": "https://www.xxxfiles.com/categories/anal/[{page}/]"
+  },
+  {
+   "label": "Arab",
+   "url": "https://www.xxxfiles.com/categories/arab/[{page}/]"
+  },
+  {
+   "label": "Asian",
+   "url": "https://www.xxxfiles.com/categories/asian/[{page}/]"
+  },
+  {
+   "label": "Babes",
+   "url": "https://www.xxxfiles.com/categories/babes/[{page}/]"
+  },
+  {
+   "label": "BBW",
+   "url": "https://www.xxxfiles.com/categories/bbw/[{page}/]"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://www.xxxfiles.com/categories/bdsm/[{page}/]"
+  },
+  {
+   "label": "Big Ass",
+   "url": "https://www.xxxfiles.com/categories/big-ass/[{page}/]"
+  },
+  {
+   "label": "Big Boobs",
+   "url": "https://www.xxxfiles.com/categories/big-boobs/[{page}/]"
+  },
+  {
+   "label": "Big Butts",
+   "url": "https://www.xxxfiles.com/categories/big-butts/[{page}/]"
+  },
+  {
+   "label": "Big Cock",
+   "url": "https://www.xxxfiles.com/categories/big-cock/[{page}/]"
+  },
+  {
+   "label": "Big Dick",
+   "url": "https://www.xxxfiles.com/categories/big-dick/[{page}/]"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://www.xxxfiles.com/categories/big-tits2/[{page}/]"
+  },
+  {
+   "label": "Blonde",
+   "url": "https://www.xxxfiles.com/categories/blonde/[{page}/]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://www.xxxfiles.com/categories/blowjob/[{page}/]"
+  },
+  {
+   "label": "Brazilian",
+   "url": "https://www.xxxfiles.com/categories/brazilian/[{page}/]"
+  },
+  {
+   "label": "British",
+   "url": "https://www.xxxfiles.com/categories/british/[{page}/]"
+  },
+  {
+   "label": "Brunette",
+   "url": "https://www.xxxfiles.com/categories/brunette/[{page}/]"
+  },
+  {
+   "label": "Bukkake",
+   "url": "https://www.xxxfiles.com/categories/bukkake/[{page}/]"
+  },
+  {
+   "label": "Casting",
+   "url": "https://www.xxxfiles.com/categories/casting/[{page}/]"
+  },
+  {
+   "label": "College",
+   "url": "https://www.xxxfiles.com/categories/college/[{page}/]"
+  },
+  {
+   "label": "Compilation",
+   "url": "https://www.xxxfiles.com/categories/compilation/[{page}/]"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://www.xxxfiles.com/categories/creampie/[{page}/]"
+  },
+  {
+   "label": "Cuckold",
+   "url": "https://www.xxxfiles.com/categories/cuckold/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://www.xxxfiles.com/categories/cumshot/[{page}/]"
+  },
+  {
+   "label": "Czech",
+   "url": "https://www.xxxfiles.com/categories/czech/[{page}/]"
+  },
+  {
+   "label": "Deepthroat",
+   "url": "https://www.xxxfiles.com/categories/deepthroat/[{page}/]"
+  },
+  {
+   "label": "Double Penetration",
+   "url": "https://www.xxxfiles.com/categories/double-penetration2/[{page}/]"
+  },
+  {
+   "label": "Ebony",
+   "url": "https://www.xxxfiles.com/categories/ebony/[{page}/]"
+  },
+  {
+   "label": "Facial",
+   "url": "https://www.xxxfiles.com/categories/facial/[{page}/]"
+  },
+  {
+   "label": "Feet",
+   "url": "https://www.xxxfiles.com/categories/feet/[{page}/]"
+  },
+  {
+   "label": "Fetish",
+   "url": "https://www.xxxfiles.com/categories/fetish/[{page}/]"
+  },
+  {
+   "label": "Fisting",
+   "url": "https://www.xxxfiles.com/categories/fisting/[{page}/]"
+  },
+  {
+   "label": "French",
+   "url": "https://www.xxxfiles.com/categories/french/[{page}/]"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://www.xxxfiles.com/categories/gangbang/[{page}/]"
+  },
+  {
+   "label": "German",
+   "url": "https://www.xxxfiles.com/categories/german/[{page}/]"
+  },
+  {
+   "label": "Group Sex",
+   "url": "https://www.xxxfiles.com/categories/group-sex/[{page}/]"
+  },
+  {
+   "label": "Hairy",
+   "url": "https://www.xxxfiles.com/categories/hairy/[{page}/]"
+  },
+  {
+   "label": "Handjob",
+   "url": "https://www.xxxfiles.com/categories/handjob/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-"
+}

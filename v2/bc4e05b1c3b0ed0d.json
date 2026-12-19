@@ -1,0 +1,208 @@
+{
+ "sitetag": "sextvx",
+ "base": "https://www.sextvx.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/sextvx.com?size=120",
+ "newUrl": "https://www.sextvx.com/recent/[{page}]",
+ "mvUrl": "https://www.sextvx.com/popular/[{page}]",
+ "searchUrl": "https://www.sextvx.com/results?search_query={q}&page={page}",
+ "searchReplacer": "+",
+ "listDiv": "div.video.rotate",
+ "linkSelector": "a[href*=/video/]",
+ "titleSelector": ".video_thumb img",
+ "titleAttr": "alt",
+ "imgSelector": ".video_thumb img",
+ "imgAttr": "data-src",
+ "previewSelector": "div.videoprev",
+ "previewAttr": "data-url",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "source[type=video/mp4]",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "detailsScope": "div.categorieslist",
+ "categories": [
+  {
+   "label": "Amateur",
+   "url": "https://www.sextvx.com/category/amateur/[{page}]"
+  },
+  {
+   "label": "Anal",
+   "url": "https://www.sextvx.com/category/anal/[{page}]"
+  },
+  {
+   "label": "Arab",
+   "url": "https://www.sextvx.com/category/arab/[{page}]"
+  },
+  {
+   "label": "Asian",
+   "url": "https://www.sextvx.com/category/asian/[{page}]"
+  },
+  {
+   "label": "Babes",
+   "url": "https://www.sextvx.com/category/babes/[{page}]"
+  },
+  {
+   "label": "BBW",
+   "url": "https://www.sextvx.com/category/bbw/[{page}]"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://www.sextvx.com/category/bdsm/[{page}]"
+  },
+  {
+   "label": "Big Boobs",
+   "url": "https://www.sextvx.com/category/big%20boobs/[{page}]"
+  },
+  {
+   "label": "Big Butts",
+   "url": "https://www.sextvx.com/category/big%20butts/[{page}]"
+  },
+  {
+   "label": "Blonde",
+   "url": "https://www.sextvx.com/category/blonde/[{page}]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://www.sextvx.com/category/blowjob/[{page}]"
+  },
+  {
+   "label": "Brunette",
+   "url": "https://www.sextvx.com/category/brunette/[{page}]"
+  },
+  {
+   "label": "Bukkake",
+   "url": "https://www.sextvx.com/category/bukkake/[{page}]"
+  },
+  {
+   "label": "Casting",
+   "url": "https://www.sextvx.com/category/casting/[{page}]"
+  },
+  {
+   "label": "College",
+   "url": "https://www.sextvx.com/category/college/[{page}]"
+  },
+  {
+   "label": "Compilation",
+   "url": "https://www.sextvx.com/category/compilation/[{page}]"
+  },
+  {
+   "label": "Cuckold",
+   "url": "https://www.sextvx.com/category/cuckold/[{page}]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://www.sextvx.com/category/cumshot/[{page}]"
+  },
+  {
+   "label": "Czech",
+   "url": "https://www.sextvx.com/category/czech/[{page}]"
+  },
+  {
+   "label": "Deepthroat",
+   "url": "https://www.sextvx.com/category/deepthroat/[{page}]"
+  },
+  {
+   "label": "Double Penetration",
+   "url": "https://www.sextvx.com/category/double%20penetration/[{page}]"
+  },
+  {
+   "label": "Ebony",
+   "url": "https://www.sextvx.com/category/ebony/[{page}]"
+  },
+  {
+   "label": "Feet",
+   "url": "https://www.sextvx.com/category/feet/[{page}]"
+  },
+  {
+   "label": "Fetish",
+   "url": "https://www.sextvx.com/category/fetish/[{page}]"
+  },
+  {
+   "label": "Fisting",
+   "url": "https://www.sextvx.com/category/fisting/[{page}]"
+  },
+  {
+   "label": "French",
+   "url": "https://www.sextvx.com/category/french/[{page}]"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://www.sextvx.com/category/gangbang/[{page}]"
+  },
+  {
+   "label": "German",
+   "url": "https://www.sextvx.com/category/german/[{page}]"
+  },
+  {
+   "label": "Group Sex",
+   "url": "https://www.sextvx.com/category/group%20sex/[{page}]"
+  },
+  {
+   "label": "Hairy",
+   "url": "https://www.sextvx.com/category/hairy/[{page}]"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://www.sextvx.com/category/hardcore/[{page}]"
+  },
+  {
+   "label": "Hd-Porn",
+   "url": "https://www.sextvx.com/category/hd-porn/[{page}]"
+  },
+  {
+   "label": "Indian",
+   "url": "https://www.sextvx.com/category/indian/[{page}]"
+  },
+  {
+   "label": "Interracial",
+   "url": "https://www.sextvx.com/category/interracial/[{page}]"
+  },
+  {
+   "label": "Japanese",
+   "url": "https://www.sextvx.com/category/japanese/[{page}]"
+  },
+  {
+   "label": "Latina",
+   "url": "https://www.sextvx.com/category/latina/[{page}]"
+  },
+  {
+   "label": "Massage",
+   "url": "https://www.sextvx.com/category/massage/[{page}]"
+  },
+  {
+   "label": "Masturbation",
+   "url": "https://www.sextvx.com/category/masturbation/[{page}]"
+  },
+  {
+   "label": "MILF",
+   "url": "https://www.sextvx.com/category/milf/[{page}]"
+  },
+  {
+   "label": "Outdoor",
+   "url": "https://www.sextvx.com/category/outdoor/[{page}]"
+  }
+ ],
+ "categoryReplacer": "-",
+ "durationSelector": "div.thumb-info",
+ "durationRegex": "(\\d+\\s*min)",
+ "related": {
+  "apiUrl": "https://www.sextvx.com/video/related/{id}",
+  "apiIdRegex": "/video/(\\d+)",
+  "jsonList": {
+   "blobRegex": "(?s)^\\s*(\\[.*\\])\\s*$",
+   "arrayKey": "",
+   "titleKey": "title",
+   "urlKey": "url.en",
+   "thumbKey": "picture",
+   "durationKey": "duration",
+   "durationSeconds": false,
+   "previewKey": "prev",
+   "dateKey": null
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "sitetag": "astalavr",
+  "base": "https://astalavr.com",
+  "logo": "https://favicon.yandex.net/favicon/v2/astalavr.com?size=120",
+  "newUrl": "https://astalavr.com/videos?page={page}",
+  "mvUrl": "https://astalavr.com/videos/popular?page={page}",
+  "hotUrl": "https://astalavr.com/videos/best?page={page}",
+  "searchUrl": "https://astalavr.com/search/{q}?page={page}",
+  "searchReplacer": "+",
+  "pageStart": 1,
+  "pageStep": 1,
+  "listDiv": "div.videos-block li",
+  "linkSelector": "a.video-item",
+  "titleSelector": "h3",
+  "imgSelector": "img.w-full",
+  "imgAttr": "src",
+  "durationSelector": "div.custom-lg",
+  "previewSelector": "a.video-item",
+  "previewAttr": "data-video",
+  "cookies": {},
+  "forceWebView": true,
+  "vr": "SIDE_BY_SIDE",
+  "stream": {
+    "regexes": [
+      "<source\\s+src=\"(https://[^\"]+\\.mp4[^\"]*)\""
+    ],
+    "sourceSelector": "dl8-video source",
+    "sourceAttr": "src",
+    "iframeSelector": null,
+    "rangeFromStart": true,
+    "dl8Qualities": true
+  }
+}

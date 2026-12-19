@@ -1,0 +1,140 @@
+{
+ "sitetag": "fyxxr",
+ "base": "https://fyxxr.to",
+ "logo": "https://favicon.yandex.net/favicon/v2/fyxxr.to?size=120",
+ "newUrl": "https://fyxxr.to/latest-updates/[{page}/]",
+ "mvUrl": "https://fyxxr.to/most-popular/[{page}/]",
+ "hotUrl": "https://fyxxr.to/top-rated/[{page}/]",
+ "searchUrl": "https://fyxxr.to/search/{q}/?from_videos={page}",
+ "searchReplacer": "-",
+ "listDiv": "div.item",
+ "linkSelector": "a[href*=/video/]",
+ "imgSelector": "img",
+ "imgAttr": "data-original",
+ "durationSelector": "div.duration",
+ "previewAttr": "data-preview",
+ "stream": {
+  "regexes": [
+   "video(?:_alt)?_url\\d*\\s*:\\s*'([^']+)'",
+   "(https?://[^\"'\\s]*/get_file/[^\"'\\s]*\\.mp4/?[^\"'\\s]*)"
+  ],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "detailsNoMetaDescription": true,
+ "categories": [
+  {
+   "label": "Anal",
+   "url": "https://fyxxr.to/categories/anal/[{page}/]"
+  },
+  {
+   "label": "Arsch",
+   "url": "https://fyxxr.to/categories/arsch/[{page}/]"
+  },
+  {
+   "label": "BBC",
+   "url": "https://fyxxr.to/categories/bbc/[{page}/]"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://fyxxr.to/categories/bdsm/[{page}/]"
+  },
+  {
+   "label": "Blonde",
+   "url": "https://fyxxr.to/categories/blonde/[{page}/]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://fyxxr.to/categories/blowjob/[{page}/]"
+  },
+  {
+   "label": "Bukkake",
+   "url": "https://fyxxr.to/categories/bukkake/[{page}/]"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://fyxxr.to/categories/creampie/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://fyxxr.to/categories/cumshot/[{page}/]"
+  },
+  {
+   "label": "Deepthroat",
+   "url": "https://fyxxr.to/categories/deepthroat/[{page}/]"
+  },
+  {
+   "label": "Dildo",
+   "url": "https://fyxxr.to/categories/dildo/[{page}/]"
+  },
+  {
+   "label": "Dirty Talk",
+   "url": "https://fyxxr.to/categories/dirty-talk/[{page}/]"
+  },
+  {
+   "label": "Dreier",
+   "url": "https://fyxxr.to/categories/dreier/[{page}/]"
+  },
+  {
+   "label": "Fetisch",
+   "url": "https://fyxxr.to/categories/fetisch/[{page}/]"
+  },
+  {
+   "label": "Fisting",
+   "url": "https://fyxxr.to/categories/fisting/[{page}/]"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://fyxxr.to/categories/gangbang/[{page}/]"
+  },
+  {
+   "label": "Große Titten",
+   "url": "https://fyxxr.to/categories/grosse-titten/[{page}/]"
+  },
+  {
+   "label": "Handjob",
+   "url": "https://fyxxr.to/categories/handjob/[{page}/]"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://fyxxr.to/categories/hardcore/[{page}/]"
+  },
+  {
+   "label": "Kleine Titten",
+   "url": "https://fyxxr.to/categories/kleine-titten/[{page}/]"
+  },
+  {
+   "label": "Massage",
+   "url": "https://fyxxr.to/categories/massage/[{page}/]"
+  },
+  {
+   "label": "MILF",
+   "url": "https://fyxxr.to/categories/milf/[{page}/]"
+  },
+  {
+   "label": "Natursekt",
+   "url": "https://fyxxr.to/categories/natursekt/[{page}/]"
+  },
+  {
+   "label": "POV",
+   "url": "https://fyxxr.to/categories/pov/[{page}/]"
+  },
+  {
+   "label": "Solo",
+   "url": "https://fyxxr.to/categories/solo/[{page}/]"
+  },
+  {
+   "label": "Tattoo",
+   "url": "https://fyxxr.to/categories/tattoo/[{page}/]"
+  },
+  {
+   "label": "Teen",
+   "url": "https://fyxxr.to/categories/teen/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-"
+}

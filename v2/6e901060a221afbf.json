@@ -1,0 +1,192 @@
+{
+ "sitetag": "threemovs",
+ "base": "https://www.3movs.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/3movs.com?size=120",
+ "newUrl": "https://www.3movs.com/latest-updates/[{page}/]",
+ "mvUrl": "https://www.3movs.com/most-viewed/[{page}/]",
+ "hotUrl": "https://www.3movs.com/top-rated/[{page}/]",
+ "searchUrl": "https://www.3movs.com/search_videos/?q={q}&from_videos={page}",
+ "searchReplacer": "+",
+ "listDiv": "div.item.thumb",
+ "linkSelector": "a.wrap_image",
+ "imgSelector": "img.lazyload",
+ "imgAttr": "data-src",
+ "durationSelector": "div.time",
+ "previewAttr": "data-preview",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [
+   "video(?:_alt)?_url\\d*\\s*:\\s*'([^']+)'",
+   "(https?://[^\"'\\s]*/get_file/[^\"'\\s]*\\.mp4/?[^\"'\\s]*)"
+  ],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "Amateur",
+   "url": "https://www.3movs.com/categories/amateur/"
+  },
+  {
+   "label": "Anal",
+   "url": "https://www.3movs.com/categories/anal/"
+  },
+  {
+   "label": "Asian",
+   "url": "https://www.3movs.com/categories/asian/"
+  },
+  {
+   "label": "BDSM",
+   "url": "https://www.3movs.com/categories/bdsm/"
+  },
+  {
+   "label": "Big Ass",
+   "url": "https://www.3movs.com/categories/big-ass/"
+  },
+  {
+   "label": "Big Cock",
+   "url": "https://www.3movs.com/categories/big-cock/"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://www.3movs.com/categories/big-tits/"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://www.3movs.com/categories/blowjob/"
+  },
+  {
+   "label": "Casting",
+   "url": "https://www.3movs.com/categories/casting/"
+  },
+  {
+   "label": "Compilation",
+   "url": "https://www.3movs.com/categories/compilation/"
+  },
+  {
+   "label": "Cuckold",
+   "url": "https://www.3movs.com/categories/cuckold/"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://www.3movs.com/categories/cumshot/"
+  },
+  {
+   "label": "Czech",
+   "url": "https://www.3movs.com/categories/czech/"
+  },
+  {
+   "label": "Deepthroat",
+   "url": "https://www.3movs.com/categories/deepthroat/"
+  },
+  {
+   "label": "Double Penetration",
+   "url": "https://www.3movs.com/categories/double-penetration/"
+  },
+  {
+   "label": "Ebony",
+   "url": "https://www.3movs.com/categories/ebony/"
+  },
+  {
+   "label": "French",
+   "url": "https://www.3movs.com/categories/french/"
+  },
+  {
+   "label": "Gangbang",
+   "url": "https://www.3movs.com/categories/gangbang/"
+  },
+  {
+   "label": "German",
+   "url": "https://www.3movs.com/categories/german/"
+  },
+  {
+   "label": "Handjob",
+   "url": "https://www.3movs.com/categories/handjob/"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://www.3movs.com/categories/hardcore/"
+  },
+  {
+   "label": "Homemade",
+   "url": "https://www.3movs.com/categories/homemade/"
+  },
+  {
+   "label": "Interracial",
+   "url": "https://www.3movs.com/categories/interracial/"
+  },
+  {
+   "label": "Japanese",
+   "url": "https://www.3movs.com/categories/japanese/"
+  },
+  {
+   "label": "Lesbian",
+   "url": "https://www.3movs.com/categories/lesbian/"
+  },
+  {
+   "label": "Lingerie",
+   "url": "https://www.3movs.com/categories/lingerie/"
+  },
+  {
+   "label": "Massage",
+   "url": "https://www.3movs.com/categories/massage/"
+  },
+  {
+   "label": "Mature",
+   "url": "https://www.3movs.com/categories/mature/"
+  },
+  {
+   "label": "MILF",
+   "url": "https://www.3movs.com/categories/milf/"
+  },
+  {
+   "label": "Outdoor",
+   "url": "https://www.3movs.com/categories/outdoor/"
+  },
+  {
+   "label": "Pornstar",
+   "url": "https://www.3movs.com/categories/pornstar/"
+  },
+  {
+   "label": "POV",
+   "url": "https://www.3movs.com/categories/pov/"
+  },
+  {
+   "label": "Public",
+   "url": "https://www.3movs.com/categories/public/"
+  },
+  {
+   "label": "Russian",
+   "url": "https://www.3movs.com/categories/russian/"
+  },
+  {
+   "label": "Small Tits",
+   "url": "https://www.3movs.com/categories/small-tits/"
+  },
+  {
+   "label": "Spanish",
+   "url": "https://www.3movs.com/categories/spanish/"
+  },
+  {
+   "label": "Threesome",
+   "url": "https://www.3movs.com/categories/threesome/"
+  },
+  {
+   "label": "Toys",
+   "url": "https://www.3movs.com/categories/toys/"
+  },
+  {
+   "label": "Vintage",
+   "url": "https://www.3movs.com/categories/vintage/"
+  },
+  {
+   "label": "Voyeur",
+   "url": "https://www.3movs.com/categories/voyeur/"
+  }
+ ],
+ "categoryReplacer": "-"
+}

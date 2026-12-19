@@ -1,0 +1,25 @@
+{
+ "sitetag": "trendyporn",
+ "base": "https://www.trendyporn.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/trendyporn.com?size=120",
+ "newUrl": "https://www.trendyporn.com/most-recent/page{page}.html",
+ "mvUrl": "https://www.trendyporn.com/most-viewed/page{page}.html",
+ "hotUrl": "https://www.trendyporn.com/top-rated/page{page}.html",
+ "searchUrl": "https://www.trendyporn.com/search/{q}/page{page}.html",
+ "searchReplacer": "-",
+ "listDiv": "div.vid",
+ "linkSelector": "a.video-link",
+ "imgSelector": "img.lazy",
+ "imgAttr": "data-original",
+ "durationSelector": "div.duration",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {}
+}

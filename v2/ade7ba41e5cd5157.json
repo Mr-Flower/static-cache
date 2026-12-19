@@ -1,0 +1,154 @@
+{
+ "sitetag": "xozilla",
+ "base": "https://www.xozilla.com",
+ "logo": "https://favicon.yandex.net/favicon/v2/xozilla.com?size=120",
+ "newUrl": "https://www.xozilla.com/latest-updates/[{page}/]",
+ "mvUrl": "https://www.xozilla.com/most-popular/[{page}/]",
+ "hotUrl": "https://www.xozilla.com/top-rated/[{page}/]",
+ "searchUrl": "https://www.xozilla.com/search/{q}/?from_videos={page}",
+ "searchReplacer": "-",
+ "listDiv": "a.item",
+ "linkSelector": "a.item[href*=/videos/]",
+ "titleSelector": "img.thumb",
+ "titleAttr": "alt",
+ "imgSelector": "img.thumb",
+ "imgAttr": "data-original",
+ "previewAttr": "vthumb",
+ "idOrder": "link",
+ "stream": {
+  "regexes": [
+   "video(?:_alt)?_url\\d*\\s*:\\s*'([^']+)'",
+   "(https?://[^\"'\\s]*/get_file/[^\"'\\s]*\\.mp4/?[^\"'\\s]*)"
+  ],
+  "sourceSelector": "video source",
+  "sourceAttr": "src",
+  "iframeSelector": null
+ },
+ "pageStart": 1,
+ "pageStep": 1,
+ "cookies": {},
+ "categories": [
+  {
+   "label": "Amateur",
+   "url": "https://www.xozilla.com/categories/amateur/[{page}/]"
+  },
+  {
+   "label": "Anal",
+   "url": "https://www.xozilla.com/categories/anal/[{page}/]"
+  },
+  {
+   "label": "Asian",
+   "url": "https://www.xozilla.com/categories/asian/[{page}/]"
+  },
+  {
+   "label": "Babes",
+   "url": "https://www.xozilla.com/categories/babes/[{page}/]"
+  },
+  {
+   "label": "BBW",
+   "url": "https://www.xozilla.com/categories/bbw/[{page}/]"
+  },
+  {
+   "label": "Big Boobs",
+   "url": "https://www.xozilla.com/categories/big-boobs/[{page}/]"
+  },
+  {
+   "label": "Big Butts",
+   "url": "https://www.xozilla.com/categories/big-butts/[{page}/]"
+  },
+  {
+   "label": "Big Cock",
+   "url": "https://www.xozilla.com/categories/big-cock/[{page}/]"
+  },
+  {
+   "label": "Big Dick",
+   "url": "https://www.xozilla.com/categories/big-dick/[{page}/]"
+  },
+  {
+   "label": "Big Tits",
+   "url": "https://www.xozilla.com/categories/big-tits/[{page}/]"
+  },
+  {
+   "label": "Blonde",
+   "url": "https://www.xozilla.com/categories/blonde/[{page}/]"
+  },
+  {
+   "label": "Blowjob",
+   "url": "https://www.xozilla.com/categories/blowjob/[{page}/]"
+  },
+  {
+   "label": "Creampie",
+   "url": "https://www.xozilla.com/categories/creampie/[{page}/]"
+  },
+  {
+   "label": "Cumshot",
+   "url": "https://www.xozilla.com/categories/cumshot/[{page}/]"
+  },
+  {
+   "label": "Czech",
+   "url": "https://www.xozilla.com/categories/czech/[{page}/]"
+  },
+  {
+   "label": "Double Penetration",
+   "url": "https://www.xozilla.com/categories/double-penetration/[{page}/]"
+  },
+  {
+   "label": "Group Sex",
+   "url": "https://www.xozilla.com/categories/group-sex/[{page}/]"
+  },
+  {
+   "label": "Hairy",
+   "url": "https://www.xozilla.com/categories/hairy/[{page}/]"
+  },
+  {
+   "label": "Hardcore",
+   "url": "https://www.xozilla.com/categories/hardcore/[{page}/]"
+  },
+  {
+   "label": "Interracial",
+   "url": "https://www.xozilla.com/categories/interracial/[{page}/]"
+  },
+  {
+   "label": "Japanese",
+   "url": "https://www.xozilla.com/categories/japanese/[{page}/]"
+  },
+  {
+   "label": "Lesbian",
+   "url": "https://www.xozilla.com/categories/lesbian/[{page}/]"
+  },
+  {
+   "label": "Lingerie",
+   "url": "https://www.xozilla.com/categories/lingerie/[{page}/]"
+  },
+  {
+   "label": "Masturbation",
+   "url": "https://www.xozilla.com/categories/masturbation/[{page}/]"
+  },
+  {
+   "label": "MILF",
+   "url": "https://www.xozilla.com/categories/milf/[{page}/]"
+  },
+  {
+   "label": "Pornstar",
+   "url": "https://www.xozilla.com/categories/pornstar/[{page}/]"
+  },
+  {
+   "label": "POV",
+   "url": "https://www.xozilla.com/categories/pov/[{page}/]"
+  },
+  {
+   "label": "Stockings",
+   "url": "https://www.xozilla.com/categories/stockings/[{page}/]"
+  },
+  {
+   "label": "Threesome",
+   "url": "https://www.xozilla.com/categories/threesome/[{page}/]"
+  },
+  {
+   "label": "Young",
+   "url": "https://www.xozilla.com/categories/young/[{page}/]"
+  }
+ ],
+ "categoryReplacer": "-",
+ "durationHtmlRegex": "class=\"duration\">\\s*([^<]+?)\\s*<"
+}

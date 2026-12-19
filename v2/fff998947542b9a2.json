@@ -1,0 +1,35 @@
+{
+  "sitetag": "camwhoresbay",
+  "base": "https://www.camwhoresbay.com",
+  "logo": "https://favicon.yandex.net/favicon/v2/camwhoresbay.com?size=120",
+  "newUrl": "https://www.camwhoresbay.com/latest-updates/[{page}/]",
+  "mvUrl": "https://www.camwhoresbay.com/most-popular/[{page}/]",
+  "hotUrl": "https://www.camwhoresbay.com/top-rated/[{page}/]",
+  "searchUrl": "https://www.camwhoresbay.com/search/{q}/?mode=async&function=get_block&block_id=list_videos_videos_list_search_result&q={q}&from_videos={page}",
+  "searchReplacer": "-",
+  "listDiv": "div.video-item",
+  "excludeSelector": "span.line-private",
+  "linkSelector": "a.thumb",
+  "titleSelector": "p.inf a",
+  "imgSelector": "img.cover",
+  "imgAttr": "data-original",
+  "durationSelector": "div.durations",
+  "previewImageTemplate": "https://{id}{n}.jpg",
+  "previewIdSelector": "img.cover",
+  "previewIdAttr": "data-original",
+  "previewIdRegex": "//(.+/\\d+x\\d+/)",
+  "previewImageCount": 5,
+  "previewCountAttr": "data-cnt",
+  "stream": {
+    "regexes": [
+      "video(?:_alt)?_url\\d*\\s*:\\s*'([^']+)'",
+      "(https?://[^\"'\\s]*/get_file/[^\"'\\s]*\\.mp4/?[^\"'\\s]*)"
+    ],
+    "sourceSelector": "video source",
+    "sourceAttr": "src",
+    "iframeSelector": null
+  },
+  "pageStart": 1,
+  "pageStep": 1,
+  "cookies": {}
+}
