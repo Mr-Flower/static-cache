@@ -27,6 +27,7 @@
     "postApiUrl": "https://netfapx.com/wp-admin/admin-ajax.php",
     "postApiBody": "action=get_video_url&idpost={id}",
     "postApiIdRegex": "\"post_id\"\\s*:\\s*\"(\\d+)\"",
+    "postApiCardIdRegex": "/ID(\\d+)_\\d+\\.jpg",
     "regexes": [
       "\"contentUrl\"\\s*:\\s*\"([^\"]+\\.(?:mp4|m3u8)[^\"]*)\"",
       "(https?:[^\"'\\s]+\\.m3u8[^\"'\\s]*)",
