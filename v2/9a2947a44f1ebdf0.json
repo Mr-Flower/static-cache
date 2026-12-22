@@ -1,6 +1,6 @@
 {
   "sitetag": "astalavr",
-  "base": "https://astalavr.com",
+  "base": "https://astalavr.com/",
   "logo": "https://favicon.yandex.net/favicon/v2/astalavr.com?size=120",
   "newUrl": "https://astalavr.com/videos?page={page}",
   "mvUrl": "https://astalavr.com/videos/popular?page={page}",
